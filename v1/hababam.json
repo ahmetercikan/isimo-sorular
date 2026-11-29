@@ -311,7 +311,155 @@
    "src": "https://en.wikipedia.org/wiki/Hababam_S%C4%B1n%C4%B1f%C4%B1_Tatilde",
    "k": 100260,
    "added": "2026-11-16"
+  },
+  {
+   "d": 1,
+   "q": "Hababam Sınıfı filmleri Türk sinemasının hangi adla anılan geleneği içinde yer alır?",
+   "a": [
+    "Yeşilçam",
+    "Bollywood",
+    "Hollywood",
+    "Nollywood"
+   ],
+   "tf": false,
+   "oops": "Yanlış! Hababam'ı Hindistan'a ya da Amerika'ya göndermek yok.",
+   "src": "https://www.sinefil.com/title/jypdj8y",
+   "k": 100607,
+   "added": "2026-11-29"
+  },
+  {
+   "d": 1,
+   "q": "Mahmut Hoca'yı canlandıran Münir Özkul, sinemanın yanında en çok hangi sahnede de tanınır?",
+   "a": [
+    "Tiyatro",
+    "Opera",
+    "Sirk",
+    "Bale"
+   ],
+   "tf": false,
+   "oops": "Mahmut Hoca bu cevaba bakıp başını sallardı.",
+   "src": "https://www.milliyet.com.tr/gundem/munir-ozkul-kimdir-nereli-munir-ozkul-kac-yasinda-ne-zaman-oldu-6397675",
+   "k": 100608,
+   "added": "2026-11-29"
+  },
+  {
+   "d": 1,
+   "q": "Doğru mu? Hababam Sınıfı, Türk yapımı bir film serisidir.",
+   "a": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "tf": true,
+   "oops": "Bu soruda Şaban bile doğrusunu bilirdi!",
+   "src": "https://www.beyazperde.com/filmler/film-186607/",
+   "k": 100609,
+   "added": "2026-11-29"
+  },
+  {
+   "d": 2,
+   "q": "Hababam Sınıfı'nda İnek Şaban'ı oynayan Kemal Sunal hangi şehirde doğdu?",
+   "a": [
+    "İstanbul",
+    "Ankara",
+    "Adana",
+    "İzmir"
+   ],
+   "tf": false,
+   "oops": "Şaban bile kendi şehrini şaşırmazdı.",
+   "src": "https://en.wikipedia.org/wiki/Kemal_Sunal",
+   "k": 100610,
+   "added": "2026-11-29"
+  },
+  {
+   "d": 2,
+   "q": "Badi Ekrem'i canlandıran Şener Şen hangi şehirde doğdu?",
+   "a": [
+    "Adana",
+    "Trabzon",
+    "Konya",
+    "Edirne"
+   ],
+   "tf": false,
+   "oops": "Badi Ekrem 'Yanlış, yirmi şınav!' derdi.",
+   "src": "https://www.beyazperde.com/sanatcilar/sanatci-11358/",
+   "k": 100611,
+   "added": "2026-11-29"
+  },
+  {
+   "d": 2,
+   "q": "Hababam Sınıfı'nın yazarı Rıfat Ilgaz, yazarlığın yanında hangi mesleği yapmıştır?",
+   "a": [
+    "Öğretmenlik",
+    "Doktorluk",
+    "Avukatlık",
+    "Mühendislik"
+   ],
+   "tf": false,
+   "oops": "Mahmut Hoca burada not kırardı.",
+   "src": "https://www.turkedebiyati.org/rifat-ilgaz/",
+   "k": 100612,
+   "added": "2026-11-29"
+  },
+  {
+   "d": 2,
+   "q": "Damat Ferit'i canlandıran Tarık Akan, aşağıdaki filmlerden hangisinde başrol oynamıştır?",
+   "a": [
+    "Sürü",
+    "Züğürt Ağa",
+    "Çiçek Abbas",
+    "Süt Kardeşler"
+   ],
+   "tf": false,
+   "oops": "Ferit'in 'çift dikiş' bahanesi bile buna uymaz.",
+   "src": "https://en.wikipedia.org/wiki/The_Herd_(1978_film)",
+   "k": 100613,
+   "added": "2026-11-29"
+  },
+  {
+   "d": 3,
+   "q": "Kemal Sunal hangi yıl doğdu?",
+   "a": [
+    "1944",
+    "1938",
+    "1950",
+    "1955"
+   ],
+   "tf": false,
+   "oops": "Şaban bile yaşını biraz daha iyi hesaplardı.",
+   "src": "https://en.wikipedia.org/wiki/Kemal_Sunal",
+   "k": 100614,
+   "added": "2026-11-29"
+  },
+  {
+   "d": 3,
+   "q": "Hafize Ana'yı canlandıran Adile Naşit hangi yıl doğdu?",
+   "a": [
+    "1930",
+    "1925",
+    "1940",
+    "1946"
+   ],
+   "tf": false,
+   "oops": "Hafize Ana yaşını hiç söylemezdi, sen de bilemedin.",
+   "src": "https://en.wikipedia.org/wiki/Adile_Na%C5%9Fit",
+   "k": 100615,
+   "added": "2026-11-29"
+  },
+  {
+   "d": 3,
+   "q": "Mahmut Hoca'yı canlandıran Münir Özkul hangi yıl doğdu?",
+   "a": [
+    "1925",
+    "1915",
+    "1932",
+    "1938"
+   ],
+   "tf": false,
+   "oops": "Mahmut Hoca tarih öğretmeni, bu tarihi bilirdi!",
+   "src": "https://www.milliyet.com.tr/gundem/munir-ozkul-kimdir-nereli-munir-ozkul-kac-yasinda-ne-zaman-oldu-6397675",
+   "k": 100616,
+   "added": "2026-11-29"
   }
  ],
- "updated": "2026-11-16"
+ "updated": "2026-11-29"
 }

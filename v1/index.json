@@ -1,5 +1,5 @@
 {
- "nextKey": 100607,
+ "nextKey": 100617,
  "counts": {
   "titanik": 40,
   "harrypotter": 40,
@@ -9,7 +9,7 @@
   "yenilmezler": 40,
   "matrix": 40,
   "karayipkorsanlari": 40,
-  "hababam": 21,
+  "hababam": 31,
   "gora": 7,
   "eskiya": 15,
   "aslankral": 30,
@@ -33,7 +33,7 @@
   "yenilmezler": "2026-11-25",
   "matrix": "2026-11-26",
   "karayipkorsanlari": "2026-11-27",
-  "hababam": "2026-11-16",
+  "hababam": "2026-11-29",
   "gora": "2026-11-16",
   "eskiya": "2026-11-16",
   "aslankral": "2026-11-16",
@@ -49,6 +49,13 @@
   "ezel": "2026-11-20"
  },
  "history": [
+  {
+   "at": "2026-11-29T01:24:55.835Z",
+   "id": "hababam",
+   "added": 10,
+   "rejected": 3,
+   "ok": true
+  },
   {
    "at": "2026-11-28T01:22:28.037Z",
    "id": "titanik",
@@ -295,13 +302,13 @@
    "ok": true
   }
  ],
- "updated": "2026-11-28T01:25:57.067Z",
+ "updated": "2026-11-29T01:28:07.501Z",
  "last": {
-  "at": "2026-11-28T01:22:28.037Z",
-  "id": "titanik",
+  "at": "2026-11-29T01:24:55.835Z",
+  "id": "hababam",
   "added": 10,
   "rejected": 3,
   "ok": true
  },
- "lastDaily": "2026-11-28"
+ "lastDaily": "2026-11-29"
 }
