@@ -99,7 +99,125 @@
    "src": "https://www.boxofficemojo.com/year/2004/?area=TR&ref_=bo_yl_table_5",
    "k": 100267,
    "added": "2026-11-16"
+  },
+  {
+   "d": 2,
+   "q": "Filmin bitiş şarkısını seslendiren Sagopa Kajmer hangi müzik türüyle tanınır?",
+   "a": [
+    "Rap",
+    "Arabesk",
+    "Türk sanat müziği",
+    "Rock"
+   ],
+   "tf": false,
+   "oops": "Final şarkısı sana biraz ritim kaçırttı galiba!",
+   "src": "https://en.wikipedia.org/wiki/Sagopa_Kajmer",
+   "k": 100617,
+   "added": "2026-11-30"
+  },
+  {
+   "d": 3,
+   "q": "G.O.R.A. filminin yapımcısı kimdir?",
+   "a": [
+    "Necati Akpınar",
+    "Yılmaz Erdoğan",
+    "Faruk Aksoy",
+    "Şahin Kaya"
+   ],
+   "tf": false,
+   "oops": "Yapımcı koltuğu Gora'dan bile daha uzak kaldı sana.",
+   "src": "https://en.wikipedia.org/wiki/G.O.R.A.",
+   "k": 100618,
+   "added": "2026-11-30"
+  },
+  {
+   "d": 1,
+   "q": "Bob Marley Faruk'un en dikkat çeken görünüşü hangisidir?",
+   "a": [
+    "Rasta saçları",
+    "Kel kafası",
+    "Uzun sakalı",
+    "Şapkası"
+   ],
+   "tf": false,
+   "oops": "Adı Bob Marley olan birinin saçına bakmak yeterdi!",
+   "src": "https://www.haberler.com/haberler/bob-marley-faruk-kim-14302361-haberi/",
+   "k": 100619,
+   "added": "2026-11-30"
+  },
+  {
+   "d": 1,
+   "q": "Doğru mu? Arif, Gora'ya Dünya'dan kaçırılan tek insandır.",
+   "a": [
+    "Yanlış",
+    "Doğru"
+   ],
+   "tf": true,
+   "oops": "Hapishanede Arif'ten başka Dünyalılar da var, bir daha say.",
+   "src": "https://en.wikipedia.org/wiki/G.O.R.A.",
+   "k": 100620,
+   "added": "2026-11-30"
+  },
+  {
+   "d": 2,
+   "q": "Aşağıdakilerden hangisi G.O.R.A.'da geçen bir karakter DEĞİLDİR?",
+   "a": [
+    "Komutan Balar",
+    "Teğmen Cheeba",
+    "Asker Tihulu",
+    "Rend-Roy"
+   ],
+   "tf": false,
+   "oops": "Gora'da öyle biri yok, ama olsa yine kötü çıkardı.",
+   "src": "https://www.sinematurk.com/film/8314-g-o-r-a",
+   "k": 100621,
+   "added": "2026-11-30"
+  },
+  {
+   "d": 2,
+   "q": "G.O.R.A. hangi ayda vizyona girdi?",
+   "a": [
+    "Kasım",
+    "Mart",
+    "Haziran",
+    "Aralık"
+   ],
+   "tf": false,
+   "oops": "Takvim de sizi başka bir gezegene kaçırmış gibi.",
+   "src": "https://boxofficeturkiye.com/film/g-o-r-a--2004171",
+   "k": 100622,
+   "added": "2026-11-30"
+  },
+  {
+   "d": 1,
+   "q": "Arif Işık'ı Dünya'dan Gora'ya hangi araç götürür?",
+   "a": [
+    "Uzay gemisi",
+    "Zaman makinesi",
+    "Dev bir roket",
+    "Denizaltı"
+   ],
+   "tf": false,
+   "oops": "Arif de aynı şeyi sandı: biri şaka yapıyor!",
+   "src": "https://www.milliyet.com.tr/galeri/g-o-r-a-filmi-konusu-nedir-oyunculari-kimler-g-o-r-a-filmi-nerede-ve-ne-zaman-cekildi-7163659",
+   "k": 100623,
+   "added": "2026-11-30"
+  },
+  {
+   "d": 3,
+   "q": "G.O.R.A. filminin müziklerini kim besteledi?",
+   "a": [
+    "Ozan Çolakoğlu",
+    "Fazıl Say",
+    "Gökhan Kırdar",
+    "Kenan Doğulu"
+   ],
+   "tf": false,
+   "oops": "Müzik kulağın pek iyi değil, 216 bile duydu.",
+   "src": "https://www.wikiwand.com/en/G.O.R.A.",
+   "k": 100624,
+   "added": "2026-11-30"
   }
  ],
- "updated": "2026-11-16"
+ "updated": "2026-11-30"
 }
