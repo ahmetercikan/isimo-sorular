@@ -1,5 +1,5 @@
 {
- "nextKey": 100625,
+ "nextKey": 100635,
  "counts": {
   "titanik": 40,
   "harrypotter": 40,
@@ -11,7 +11,7 @@
   "karayipkorsanlari": 40,
   "hababam": 31,
   "gora": 15,
-  "eskiya": 15,
+  "eskiya": 25,
   "aslankral": 30,
   "karlarulkesi": 30,
   "oyuncakhikayesi": 30,
@@ -35,7 +35,7 @@
   "karayipkorsanlari": "2026-11-27",
   "hababam": "2026-11-29",
   "gora": "2026-11-30",
-  "eskiya": "2026-11-16",
+  "eskiya": "2026-12-01",
   "aslankral": "2026-11-16",
   "karlarulkesi": "2026-11-16",
   "oyuncakhikayesi": "2026-11-16",
@@ -49,6 +49,13 @@
   "ezel": "2026-11-20"
  },
  "history": [
+  {
+   "at": "2026-12-01T01:16:05.735Z",
+   "id": "eskiya",
+   "added": 10,
+   "rejected": 4,
+   "ok": true
+  },
   {
    "at": "2026-11-30T01:22:05.663Z",
    "id": "gora",
@@ -309,13 +316,13 @@
    "ok": true
   }
  ],
- "updated": "2026-11-30T01:26:56.465Z",
+ "updated": "2026-12-01T01:19:20.669Z",
  "last": {
-  "at": "2026-11-30T01:22:05.663Z",
-  "id": "gora",
-  "added": 8,
-  "rejected": 6,
+  "at": "2026-12-01T01:16:05.735Z",
+  "id": "eskiya",
+  "added": 10,
+  "rejected": 4,
   "ok": true
  },
- "lastDaily": "2026-11-30"
+ "lastDaily": "2026-12-01"
 }

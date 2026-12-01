@@ -221,7 +221,157 @@
    "src": "https://en.wikipedia.org/wiki/%C5%9Eener_%C5%9Een",
    "k": 100282,
    "added": "2026-11-16"
+  },
+  {
+   "d": 1,
+   "q": "Filmin adındaki \"eşkıya\" sözcüğü ne anlama gelir?",
+   "a": [
+    "Haydut",
+    "Çoban",
+    "Tüccar",
+    "Göçebe"
+   ],
+   "tf": false,
+   "oops": "Eşkıya çoban değil, dağların asi çocuğu!",
+   "src": "https://www.ntv.com.tr/ne-demek/eskiya-ne-demek",
+   "k": 100625,
+   "added": "2026-12-01"
+  },
+  {
+   "d": 1,
+   "q": "Eşkıya hangi ülkenin yapımıdır?",
+   "a": [
+    "Türkiye",
+    "Yunanistan",
+    "İran",
+    "Azerbaycan"
+   ],
+   "tf": false,
+   "oops": "Harita sınavı değil ama yine de yanlış!",
+   "src": "https://tr.wikipedia.org/wiki/E%C5%9Fk%C4%B1ya_(film)",
+   "k": 100626,
+   "added": "2026-12-01"
+  },
+  {
+   "d": 1,
+   "q": "Hangi oyuncu Eşkıya'nın kadrosunda yer almaz?",
+   "a": [
+    "Tarık Akan",
+    "Şener Şen",
+    "Uğur Yücel",
+    "Şermin Hürmeriç"
+   ],
+   "tf": false,
+   "oops": "Kadroyu bir daha kontrol et, eşkıya sen değilsin!",
+   "src": "https://tr.wikipedia.org/wiki/E%C5%9Fk%C4%B1ya_(film)",
+   "k": 100627,
+   "added": "2026-12-01"
+  },
+  {
+   "d": 2,
+   "q": "Hangisi Yavuz Turgul'un yönetmenliğini yapmadığı bir filmdir?",
+   "a": [
+    "Vizontele",
+    "Muhsin Bey",
+    "Gölge Oyunu",
+    "Gönül Yarası"
+   ],
+   "tf": false,
+   "oops": "Turgul'un filmografisinde bu yok, yine dene!",
+   "src": "https://en.wikipedia.org/wiki/Yavuz_Turgul",
+   "k": 100628,
+   "added": "2026-12-01"
+  },
+  {
+   "d": 2,
+   "q": "Şener Şen'in başrolünü oynadığı filmlerden hangisidir?",
+   "a": [
+    "Züğürt Ağa",
+    "Babam ve Oğlum",
+    "Vizontele",
+    "Sürü"
+   ],
+   "tf": false,
+   "oops": "Şener Şen bu filmde yok, ağa değil figüran bile değil!",
+   "src": "https://en.wikipedia.org/wiki/Z%C3%BC%C4%9F%C3%BCrt_A%C4%9Fa",
+   "k": 100629,
+   "added": "2026-12-01"
+  },
+  {
+   "d": 2,
+   "q": "Yavuz Turgul'un 2010 yılında gösterime giren filmi hangisidir?",
+   "a": [
+    "Av Mevsimi",
+    "Gönül Yarası",
+    "Muhsin Bey",
+    "Gölge Oyunu"
+   ],
+   "tf": false,
+   "oops": "Av mevsimi açıldı ama sen ıskaladın!",
+   "src": "https://en.wikipedia.org/wiki/Yavuz_Turgul",
+   "k": 100630,
+   "added": "2026-12-01"
+  },
+  {
+   "d": 2,
+   "q": "Yavuz Turgul'un Gönül Yarası filmi hangi yıl gösterime girmiştir?",
+   "a": [
+    "2005",
+    "2001",
+    "2008",
+    "2003"
+   ],
+   "tf": false,
+   "oops": "Gönül yarası biraz erken ya da geç açıldı!",
+   "src": "https://www.aljazeera.com.tr/haber-analiz/portre-yavuz-turgul",
+   "k": 100631,
+   "added": "2026-12-01"
+  },
+  {
+   "d": 3,
+   "q": "Yavuz Turgul'un yönettiği ilk film hangisidir?",
+   "a": [
+    "Fahriye Abla",
+    "Muhsin Bey",
+    "Gölge Oyunu",
+    "Eşkıya"
+   ],
+   "tf": false,
+   "oops": "İlk film başka çıktı, başa sar!",
+   "src": "https://www.aljazeera.com.tr/haber-analiz/portre-yavuz-turgul",
+   "k": 100632,
+   "added": "2026-12-01"
+  },
+  {
+   "d": 3,
+   "q": "Müzik sanatçısı Erkan Oğur hangi yıl doğmuştur?",
+   "a": [
+    "1954",
+    "1948",
+    "1960",
+    "1966"
+   ],
+   "tf": false,
+   "oops": "Perdesiz gitarın yaşı sende şaştı!",
+   "src": "https://en.wikipedia.org/wiki/Erkan_O%C4%9Fur",
+   "k": 100633,
+   "added": "2026-12-01"
+  },
+  {
+   "d": 3,
+   "q": "Şener Şen'in oynadığı Züğürt Ağa filmini kim yönetmiştir?",
+   "a": [
+    "Nesli Çölgeçen",
+    "Ertem Eğilmez",
+    "Atıf Yılmaz",
+    "Zeki Ökten"
+   ],
+   "tf": false,
+   "oops": "Ağa sana kızdı, yönetmen başkası!",
+   "src": "https://en.wikipedia.org/wiki/Z%C3%BC%C4%9F%C3%BCrt_A%C4%9Fa",
+   "k": 100634,
+   "added": "2026-12-01"
   }
  ],
- "updated": "2026-11-16"
+ "updated": "2026-12-01"
 }
