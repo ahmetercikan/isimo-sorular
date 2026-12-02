@@ -450,7 +450,155 @@
    "src": "https://www.behindthevoiceactors.com/movies/The-Lion-King/voice-cast/",
    "k": 100312,
    "added": "2026-11-16"
+  },
+  {
+   "d": 1,
+   "q": "Mufasa'nın ölümünün ardından küçük Simba kendini nasıl hisseder?",
+   "a": [
+    "Suçlu",
+    "Kıskanç",
+    "Umursamaz",
+    "Gururlu"
+   ],
+   "tf": false,
+   "oops": "Yanlış cevap! Simba bile bu kadar yanılmadı.",
+   "src": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/TheLionKing1994",
+   "k": 100635,
+   "added": "2026-12-02"
+  },
+  {
+   "d": 1,
+   "q": "Scar, tahta geçmek için Mufasa ile birlikte kimi ortadan kaldırmayı planlar?",
+   "a": [
+    "Simba'yı",
+    "Zazu'yu",
+    "Sarabi'yi",
+    "Rafiki'yi"
+   ],
+   "tf": false,
+   "oops": "Scar'ın planı bu değildi, ama sen de sinsi davrandın!",
+   "src": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/TheLionKing1994",
+   "k": 100636,
+   "added": "2026-12-02"
+  },
+  {
+   "d": 1,
+   "q": "Doğru mu, yanlış mı? Pumbaa, Gurur Kayası'ndaki son savaşta sırtlanlara karşı savaşır.",
+   "a": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "tf": true,
+   "oops": "Pumbaa duysa dişlerini sana gösterirdi!",
+   "src": "https://screenrant.com/lion-king-1994-animated-ending-explained/",
+   "k": 100637,
+   "added": "2026-12-02"
+  },
+  {
+   "d": 2,
+   "q": "Mufasa: Aslan Kral'ın başında genç Mufasa'nın bilmediği, Taka'nın ise şaşırdığı beceri hangisidir?",
+   "a": [
+    "Yüzmek",
+    "Avlanmak",
+    "Kükremek",
+    "Ağaca tırmanmak"
+   ],
+   "tf": false,
+   "oops": "Bu cevapla suya düştün, yüzmeyi de bilmiyorsun!",
+   "src": "https://tvtropes.org/pmwiki/pmwiki.php/NightmareFuel/MufasaTheLionKing",
+   "k": 100638,
+   "added": "2026-12-02"
+  },
+  {
+   "d": 2,
+   "q": "1994 yapımı Aslan Kral'da Timon'u orijinalinde kim seslendirdi?",
+   "a": [
+    "Nathan Lane",
+    "Ernie Sabella",
+    "Jim Cummings",
+    "Robert Guillaume"
+   ],
+   "tf": false,
+   "oops": "Timon'un yerinde olsan Hakuna Matata derdin!",
+   "src": "https://en.wikipedia.org/wiki/The_Lion_King",
+   "k": 100639,
+   "added": "2026-12-02"
+  },
+  {
+   "d": 2,
+   "q": "1994 yapımı Aslan Kral'da Pumbaa'yı orijinalinde kim seslendirdi?",
+   "a": [
+    "Ernie Sabella",
+    "Nathan Lane",
+    "Cheech Marin",
+    "Jeremy Irons"
+   ],
+   "tf": false,
+   "oops": "Pumbaa bu cevaba kötü bir koku bıraktı.",
+   "src": "https://en.wikipedia.org/wiki/The_Lion_King",
+   "k": 100640,
+   "added": "2026-12-02"
+  },
+  {
+   "d": 2,
+   "q": "1994 yapımı Aslan Kral'da yetişkin Nala'yı orijinalinde kim seslendirdi?",
+   "a": [
+    "Moira Kelly",
+    "Whoopi Goldberg",
+    "Madge Sinclair",
+    "Beyoncé"
+   ],
+   "tf": false,
+   "oops": "Nala seni yere serip bir tur daha dener!",
+   "src": "https://en.wikipedia.org/wiki/The_Lion_King",
+   "k": 100641,
+   "added": "2026-12-02"
+  },
+  {
+   "d": 3,
+   "q": "Rafiki'yi hem 2019 Aslan Kral'da hem de Mufasa'da orijinalinde kim seslendirir?",
+   "a": [
+    "John Kani",
+    "Forest Whitaker",
+    "Idris Elba",
+    "Samuel L. Jackson"
+   ],
+   "tf": false,
+   "oops": "Rafiki sopasıyla kafana bir tıklatsa yeriydi!",
+   "src": "https://en.wikipedia.org/wiki/Mufasa:_The_Lion_King",
+   "k": 100642,
+   "added": "2026-12-02"
+  },
+  {
+   "d": 3,
+   "q": "Mufasa: Aslan Kral'da Taka'nın annesi Eshe'yi orijinalinde kim seslendirir?",
+   "a": [
+    "Thandiwe Newton",
+    "Sheila Atim",
+    "Tiffany Boone",
+    "Alfre Woodard"
+   ],
+   "tf": false,
+   "oops": "Eshe bu cevaba biraz üzüldü.",
+   "src": "https://en.wikipedia.org/wiki/Mufasa:_The_Lion_King",
+   "k": 100643,
+   "added": "2026-12-02"
+  },
+  {
+   "d": 3,
+   "q": "Mufasa: Aslan Kral'da yavru Mufasa'yı orijinalinde kim seslendirir?",
+   "a": [
+    "Braelyn Rankins",
+    "Theo Somolu",
+    "Blue Ivy Carter",
+    "JD McCrary"
+   ],
+   "tf": false,
+   "oops": "Yavru Mufasa bile bu cevaba yüzmeden kaçardı.",
+   "src": "https://www.imdb.com/title/tt13186482/",
+   "k": 100644,
+   "added": "2026-12-02"
   }
  ],
- "updated": "2026-11-16"
+ "updated": "2026-12-02"
 }
