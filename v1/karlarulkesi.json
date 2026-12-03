@@ -448,7 +448,155 @@
    "src": "https://www.themoviedb.org/movie/330457-frozen-ii/cast",
    "k": 100342,
    "added": "2026-11-16"
+  },
+  {
+   "d": 1,
+   "q": "Anna, Elsa'yı aramaya çıkarken neye biner?",
+   "a": [
+    "At",
+    "Katır",
+    "Eşek",
+    "Öküz"
+   ],
+   "tf": false,
+   "oops": "Yolculuk 'nal' sevmediyseniz biraz zor geçer!",
+   "src": "https://frozen.fandom.com/wiki/Kjekk",
+   "k": 100645,
+   "added": "2026-12-03"
+  },
+  {
+   "d": 1,
+   "q": "Olaf'ı oluşturan şey nedir?",
+   "a": [
+    "Kar",
+    "Pamuk",
+    "Kum",
+    "Hamur"
+   ],
+   "tf": false,
+   "oops": "Olaf bunu duysa kalbi erirdi!",
+   "src": "https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+   "k": 100646,
+   "added": "2026-12-03"
+  },
+  {
+   "d": 1,
+   "q": "Olaf'a göre aşk nedir?",
+   "a": [
+    "Başkasının ihtiyacını kendininkinden önce koymak",
+    "Birlikte yaz tatiline çıkmak",
+    "Sürekli sıcak sarılmak",
+    "Birbirinin cümlesini tamamlamak"
+   ],
+   "tf": false,
+   "oops": "Olaf'ın ders notları sizden daha iyi!",
+   "src": "https://movie-sounds.org/disney/frozen/373647",
+   "k": 100647,
+   "added": "2026-12-03"
+  },
+  {
+   "d": 2,
+   "q": "Hans, donmakta olan Anna'yı hangi odaya bırakıp kapıyı kilitler?",
+   "a": [
+    "Kütüphane",
+    "Mutfak",
+    "Balo salonu",
+    "Zindan"
+   ],
+   "tf": false,
+   "oops": "Bu soruda kitap okumak işe yarardı!",
+   "src": "https://disneyprincess.fandom.com/wiki/Frozen/Transcript",
+   "k": 100648,
+   "added": "2026-12-03"
+  },
+  {
+   "d": 2,
+   "q": "Weselton Dükü'nün adamının oku, Hans'ın müdahalesiyle neyi düşürür?",
+   "a": [
+    "Avizeyi",
+    "Zırhı",
+    "Kapıyı",
+    "Perdeyi"
+   ],
+   "tf": false,
+   "oops": "Cevabı bulmak için biraz parlamak gerekiyordu!",
+   "src": "https://frozen.fandom.com/wiki/Assault_on_Elsa's_ice_palace",
+   "k": 100649,
+   "added": "2026-12-03"
+  },
+  {
+   "d": 2,
+   "q": "Doğru mu, yanlış mı? Karlar Ülkesi, En İyi Animasyon Film Oscar'ını da kazanmıştır.",
+   "a": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "tf": true,
+   "oops": "Heykelciği Elsa buzdolabında saklıyor, bilgin olsun!",
+   "src": "https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+   "k": 100650,
+   "added": "2026-12-03"
+  },
+  {
+   "d": 2,
+   "q": "Elsa ile Anna'nın babasının adı nedir?",
+   "a": [
+    "Agnarr",
+    "Runeard",
+    "Mattias",
+    "Ryder"
+   ],
+   "tf": false,
+   "oops": "Aile ağacında biraz dal kırıldı!",
+   "src": "https://en.wikipedia.org/wiki/List_of_Frozen_characters",
+   "k": 100651,
+   "added": "2026-12-03"
+  },
+  {
+   "d": 3,
+   "q": "Karlar Ülkesi'nin şarkılarını hangi ikili yazmıştır?",
+   "a": [
+    "Kristen Anderson-Lopez ve Robert Lopez",
+    "Alan Menken ve Howard Ashman",
+    "Elton John ve Tim Rice",
+    "Phil Collins ve Mark Mancina"
+   ],
+   "tf": false,
+   "oops": "Nota anahtarını yanlış bulmuşsunuz!",
+   "src": "https://en.wikipedia.org/wiki/Frozen_(soundtrack)",
+   "k": 100652,
+   "added": "2026-12-03"
+  },
+  {
+   "d": 3,
+   "q": "Karlar Ülkesi filminin müziklerini (fon müziği) kim bestelemiştir?",
+   "a": [
+    "Christophe Beck",
+    "Hans Zimmer",
+    "Alan Menken",
+    "Michael Giacchino"
+   ],
+   "tf": false,
+   "oops": "Bu soruda fon müziği bile yardım etmedi!",
+   "src": "https://en.wikipedia.org/wiki/Frozen_(soundtrack)",
+   "k": 100653,
+   "added": "2026-12-03"
+  },
+  {
+   "d": 3,
+   "q": "Karlar Ülkesi 2 dünya genelinde yaklaşık ne kadar hasılat yapmıştır?",
+   "a": [
+    "1,4 milyar dolar",
+    "700 milyon dolar",
+    "950 milyon dolar",
+    "2,1 milyar dolar"
+   ],
+   "tf": false,
+   "oops": "Bu rakam buz gibi soğuk bir tahmindi!",
+   "src": "https://en.wikipedia.org/wiki/Frozen_2",
+   "k": 100654,
+   "added": "2026-12-03"
   }
  ],
- "updated": "2026-11-16"
+ "updated": "2026-12-03"
 }
