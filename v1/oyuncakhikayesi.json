@@ -450,7 +450,157 @@
    "src": "https://pixar.fandom.com/wiki/Buttercup",
    "k": 100372,
    "added": "2026-11-16"
+  },
+  {
+   "d": 1,
+   "q": "Oyuncak Hikâyesi 3 hangi yıl vizyona girdi?",
+   "a": [
+    "2010",
+    "2008",
+    "2012",
+    "2007"
+   ],
+   "tf": false,
+   "oops": "Andy bile bu kadar büyümeden bilirdi!",
+   "src": "https://en.wikipedia.org/wiki/Toy_Story_3",
+   "k": 100655,
+   "added": "2026-12-04"
+  },
+  {
+   "d": 1,
+   "q": "Woody'nin şapkası hangi renktir?",
+   "a": [
+    "Kahverengi",
+    "Kırmızı",
+    "Siyah",
+    "Beyaz"
+   ],
+   "tf": false,
+   "oops": "Şerif şapkasını kaybetmiş gibi bakıyorsun.",
+   "src": "https://disney.fandom.com/wiki/Woody",
+   "k": 100656,
+   "added": "2026-12-04"
+  },
+  {
+   "d": 1,
+   "q": "Rex hangi renk bir dinozordur?",
+   "a": [
+    "Yeşil",
+    "Mavi",
+    "Turuncu",
+    "Kırmızı"
+   ],
+   "tf": false,
+   "oops": "Rex senin cevabını duysa korkudan titrerdi.",
+   "src": "https://pixar.fandom.com/wiki/Rex",
+   "k": 100657,
+   "added": "2026-12-04"
+  },
+  {
+   "d": 2,
+   "q": "Oyuncak Hikâyesi 2 hangi yıl vizyona girdi?",
+   "a": [
+    "1999",
+    "1997",
+    "2001",
+    "2003"
+   ],
+   "tf": false,
+   "oops": "Zaman yolculuğu yapmış gibisin, biraz fazla.",
+   "src": "https://en.wikipedia.org/wiki/Toy_Story_2",
+   "k": 100658,
+   "added": "2026-12-04"
+  },
+  {
+   "d": 2,
+   "q": "Oyuncak Hikâyesi 4, En İyi Animasyon Film dalında hangi ödülü kazandı?",
+   "a": [
+    "Oscar",
+    "Altın Palmiye",
+    "Altın Ayı",
+    "Altın Portakal"
+   ],
+   "tf": false,
+   "oops": "Ödül töreninin yanından bile geçmemişsin.",
+   "src": "https://deadline.com/2020/02/toy-story-4-wins-oscar-best-animated-feature-1202855112/",
+   "k": 100659,
+   "added": "2026-12-04"
+  },
+  {
+   "d": 2,
+   "q": "Oyuncak Hikâyesi 4'te Bo Peep, yeni hayatında hangi eşyasını alet gibi kullanır?",
+   "a": [
+    "Çoban değneğini",
+    "Paraşütünü",
+    "Halatını",
+    "Şemsiyesini"
+   ],
+   "tf": false,
+   "oops": "Bo Peep bu cevaba değneğiyle çekip alırdı.",
+   "src": "https://www.rogerebert.com/reviews/toy-story-4-2019",
+   "k": 100660,
+   "added": "2026-12-04"
+  },
+  {
+   "d": 2,
+   "q": "Üçüncü filmde Ken'in en büyük tutkusu nedir?",
+   "a": [
+    "Kıyafetleri",
+    "Spor yapmak",
+    "Müzik",
+    "Yemek pişirmek"
+   ],
+   "tf": false,
+   "oops": "Ken bu cevaba şıkır şıkır kıyafetini değiştirirdi.",
+   "src": "https://www.kqed.org/arts/128790/hes-here-he-likes-his-ascot-get-used-to-it",
+   "k": 100661,
+   "added": "2026-12-04"
+  },
+  {
+   "d": 3,
+   "q": "Oyuncak Hikâyesi 3, dünya çapında 1 milyar doları aşan ilk hangi tür film oldu?",
+   "a": [
+    "Animasyon film",
+    "Çizgi roman uyarlaması",
+    "Müzikal film",
+    "Belgesel"
+   ],
+   "tf": false,
+   "oops": "Gişede bile bu cevap hasılat yapmaz.",
+   "src": "https://www.guinnessworldrecords.com/world-records/107722-first-animated-film-to-gross-1-billion",
+   "k": 100662,
+   "added": "2026-12-04"
+  },
+  {
+   "d": 3,
+   "q": "İkinci film, ilk planda hangi biçimde yayımlanmak üzere tasarlanmıştı?",
+   "a": [
+    "Doğrudan video",
+    "Televizyon dizisi",
+    "Kısa film",
+    "Tiyatro oyunu"
+   ],
+   "tf": false,
+   "oops": "Bu cevap kasetin ucunda kaldı.",
+   "src": "https://en.wikipedia.org/wiki/Toy_Story_2",
+   "k": 100663,
+   "added": "2026-12-04"
+  },
+  {
+   "d": 3,
+   "q": "Oyuncak Hikâyesi 4'teki Ducky ve Bunny'yi hangi komedi ikilisi seslendirir?",
+   "a": [
+    "Key ve Peele",
+    "Rogen ve Hill",
+    "Ferrell ve Reilly",
+    "Stiller ve Wilson"
+   ],
+   "tf": false,
+   "oops": "Ducky ile Bunny bu cevaba kahkaha atardı.",
+   "src": "https://en.wikipedia.org/wiki/Toy_Story_4",
+   "k": 100664,
+   "added": "2026-12-04"
   }
  ],
- "updated": "2026-11-16"
+ "updated": "2026-12-04"
 }
