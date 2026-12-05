@@ -446,7 +446,157 @@
    "src": "https://en.wikipedia.org/wiki/Inside_Out_2",
    "k": 100402,
    "added": "2026-11-16"
+  },
+  {
+   "d": 1,
+   "q": "Ters Yüz'ün orijinal adı nedir?",
+   "a": [
+    "Inside Out",
+    "Mind Games",
+    "Head Space",
+    "Feelings"
+   ],
+   "tf": false,
+   "oops": "Orijinal ada bakınca bile içinden çıkamadın galiba!",
+   "src": "https://en.wikipedia.org/wiki/Inside_Out",
+   "k": 100665,
+   "added": "2026-12-05"
+  },
+  {
+   "d": 1,
+   "q": "Korku sık sık ne yapar?",
+   "a": [
+    "Çığlık atar",
+    "Uyuyakalır",
+    "Şarkı söyler",
+    "Dans eder"
+   ],
+   "tf": false,
+   "oops": "Korku bu cevaba da çığlık attı, sen de yanlış bastın!",
+   "src": "https://movies.fandom.com/wiki/Inside_Out_(2015)/Transcript",
+   "k": 100666,
+   "added": "2026-12-05"
+  },
+  {
+   "d": 1,
+   "q": "Duygular Riley'i hangi araçla yönlendirir?",
+   "a": [
+    "Kontrol paneli",
+    "Direksiyon",
+    "Uzaktan kumanda",
+    "Oyun kolu"
+   ],
+   "tf": false,
+   "oops": "Panel şaşırdı, düğmeye yanlış bastın!",
+   "src": "https://www.bfi.org.uk/sight-and-sound/features/inside-out-tales-ordinary-sadness",
+   "k": 100667,
+   "added": "2026-12-05"
+  },
+  {
+   "d": 2,
+   "q": "Ters Yüz 2'de ergenlik alarmı çaldığında Riley ne yapmaktadır?",
+   "a": [
+    "Uyumaktadır",
+    "Hokey oynamaktadır",
+    "Okula gitmektedir",
+    "Telefonla konuşmaktadır"
+   ],
+   "tf": false,
+   "oops": "Riley uyuyordu, sen de galiba uyukluyordun!",
+   "src": "https://www.imdb.com/title/tt22022452/plotsummary/",
+   "k": 100668,
+   "added": "2026-12-05"
+  },
+  {
+   "d": 2,
+   "q": "Ters Yüz 2 hangi dalda Oscar'a aday oldu?",
+   "a": [
+    "En İyi Animasyon Film",
+    "En İyi Müzik",
+    "En İyi Yönetmen",
+    "En İyi Kurgu"
+   ],
+   "tf": false,
+   "oops": "Oscar jürisi de bu cevaba kaşını kaldırdı!",
+   "src": "https://en.wikipedia.org/wiki/List_of_accolades_received_by_Inside_Out_2",
+   "k": 100669,
+   "added": "2026-12-05"
+  },
+  {
+   "d": 2,
+   "q": "Üzüntü hangi giysiyi giyer?",
+   "a": [
+    "Boğazlı kazak",
+    "Tulum",
+    "Kapüşonlu sweatshirt",
+    "Pelerin"
+   ],
+   "tf": false,
+   "oops": "Üzüntü bu cevaba üşüdü, boğazlı kazağına sarıldı.",
+   "src": "https://pixar.fandom.com/wiki/Sadness",
+   "k": 100670,
+   "added": "2026-12-05"
+  },
+  {
+   "d": 2,
+   "q": "Orijinal seslendirmede Riley'nin annesini hangi oyuncu seslendirir?",
+   "a": [
+    "Diane Lane",
+    "Meg Ryan",
+    "Julia Roberts",
+    "Sandra Bullock"
+   ],
+   "tf": false,
+   "oops": "Anne bu cevaba hiç gülümsemedi!",
+   "src": "https://en.wikipedia.org/wiki/Inside_Out",
+   "k": 100671,
+   "added": "2026-12-05"
+  },
+  {
+   "d": 3,
+   "q": "İlk Ters Yüz filminde genç Riley'i orijinalinde hangi oyuncu seslendirdi?",
+   "a": [
+    "Kaitlyn Dias",
+    "Kensington Tallman",
+    "Hailee Steinfeld",
+    "Mckenna Grace"
+   ],
+   "tf": false,
+   "oops": "Riley bile bu cevaba şaşırdı!",
+   "src": "https://en.wikipedia.org/wiki/Inside_Out",
+   "k": 100672,
+   "added": "2026-12-05"
+  },
+  {
+   "d": 3,
+   "q": "İlk Ters Yüz filminin yapımcısı kimdir?",
+   "a": [
+    "Jonas Rivera",
+    "Mark Nielsen",
+    "Darla K. Anderson",
+    "Lindsey Collins"
+   ],
+   "tf": false,
+   "oops": "Yapımcı koltuğu sana göre değilmiş!",
+   "src": "https://en.wikipedia.org/wiki/Inside_Out",
+   "k": 100673,
+   "added": "2026-12-05"
+  },
+  {
+   "d": 3,
+   "q": "İlk Ters Yüz filmi dünya prömiyerini hangi festivalde yaptı?",
+   "a": [
+    "Cannes",
+    "Venedik",
+    "Sundance",
+    "Berlin"
+   ],
+   "tf": false,
+   "oops": "Kırmızı halıda yanlış kapıya girdin!",
+   "src": "https://en.wikipedia.org/wiki/Inside_Out",
+   "k": 100674,
+   "added": "2026-12-05"
   }
  ],
- "updated": "2026-11-16"
+ "updated": "2026-12-05"
 }

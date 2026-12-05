@@ -1,5 +1,5 @@
 {
- "nextKey": 100665,
+ "nextKey": 100675,
  "counts": {
   "titanik": 40,
   "harrypotter": 40,
@@ -15,7 +15,7 @@
   "aslankral": 40,
   "karlarulkesi": 40,
   "oyuncakhikayesi": 40,
-  "tersyuz": 30,
+  "tersyuz": 40,
   "shrek": 30,
   "nemo": 30,
   "buzdevri": 30,
@@ -39,7 +39,7 @@
   "aslankral": "2026-12-02",
   "karlarulkesi": "2026-12-03",
   "oyuncakhikayesi": "2026-12-04",
-  "tersyuz": "2026-11-16",
+  "tersyuz": "2026-12-05",
   "shrek": "2026-11-16",
   "nemo": "2026-11-16",
   "buzdevri": "2026-11-16",
@@ -49,6 +49,13 @@
   "ezel": "2026-11-20"
  },
  "history": [
+  {
+   "at": "2026-12-05T01:17:04.367Z",
+   "id": "tersyuz",
+   "added": 10,
+   "rejected": 1,
+   "ok": true
+  },
   {
    "at": "2026-12-04T01:18:11.038Z",
    "id": "oyuncakhikayesi",
@@ -337,13 +344,13 @@
    "ok": true
   }
  ],
- "updated": "2026-12-04T01:20:31.190Z",
+ "updated": "2026-12-05T01:21:13.039Z",
  "last": {
-  "at": "2026-12-04T01:18:11.038Z",
-  "id": "oyuncakhikayesi",
+  "at": "2026-12-05T01:17:04.367Z",
+  "id": "tersyuz",
   "added": 10,
-  "rejected": 2,
+  "rejected": 1,
   "ok": true
  },
- "lastDaily": "2026-12-04"
+ "lastDaily": "2026-12-05"
 }
