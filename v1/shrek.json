@@ -450,7 +450,157 @@
    "src": "https://en.wikipedia.org/wiki/Shrek_Forever_After",
    "k": 100432,
    "added": "2026-11-16"
+  },
+  {
+   "d": 1,
+   "q": "Çizmeli Kedi, seride ilk kez hangi filmde ortaya çıkar?",
+   "a": [
+    "Şrek 2",
+    "Şrek",
+    "Şrek 3",
+    "Şrek 4"
+   ],
+   "tf": false,
+   "oops": "Kedi seni gözleriyle bile yenmiş olabilir, bir daha dene!",
+   "src": "https://en.wikipedia.org/wiki/Puss_in_Boots_(Shrek)",
+   "k": 100675,
+   "added": "2026-12-06"
+  },
+  {
+   "d": 1,
+   "q": "Çizmeli Kedi'nin başında ne vardır?",
+   "a": [
+    "Tüylü bir şapka",
+    "Demir bir miğfer",
+    "Çiçekli bir taç",
+    "Yün bir bere"
+   ],
+   "tf": false,
+   "oops": "Kedi şapkasını çıkarıp sana selam veriyor, ama cevap yanlış.",
+   "src": "https://en.wikipedia.org/wiki/Puss_in_Boots_(Shrek)",
+   "k": 100676,
+   "added": "2026-12-06"
+  },
+  {
+   "d": 1,
+   "q": "Çizmeli Kedi hangi aksanla konuşur?",
+   "a": [
+    "İspanyol",
+    "Fransız",
+    "İtalyan",
+    "Rus"
+   ],
+   "tf": false,
+   "oops": "Bu cevap kedinin bıyığını bile titretmedi.",
+   "src": "https://en.wikipedia.org/wiki/Puss_in_Boots_(Shrek)",
+   "k": 100677,
+   "added": "2026-12-06"
+  },
+  {
+   "d": 2,
+   "q": "Orijinal dilde Lord Farquaad'a kim ses verir?",
+   "a": [
+    "John Lithgow",
+    "John Cleese",
+    "Rupert Everett",
+    "Ian McShane"
+   ],
+   "tf": false,
+   "oops": "Farquaad bu cevabı duyunca boyundan bile kısa bir kahkaha attı.",
+   "src": "https://en.wikipedia.org/wiki/List_of_characters_in_the_Shrek_franchise",
+   "k": 100678,
+   "added": "2026-12-06"
+  },
+  {
+   "d": 2,
+   "q": "Orijinal dilde Kral Harold'a kim ses verir?",
+   "a": [
+    "John Cleese",
+    "John Lithgow",
+    "Eric Idle",
+    "Walt Dohrn"
+   ],
+   "tf": false,
+   "oops": "Kral Harold kurbağa gibi zıplayıp yanlış dedi.",
+   "src": "https://en.wikipedia.org/wiki/Shrek_2",
+   "k": 100679,
+   "added": "2026-12-06"
+  },
+  {
+   "d": 2,
+   "q": "Şrek 3 hangi yıl vizyona girdi?",
+   "a": [
+    "2007",
+    "2006",
+    "2008",
+    "2009"
+   ],
+   "tf": false,
+   "oops": "Takvim yaprakları bataklığa düştü, tekrar bak!",
+   "src": "https://en.wikipedia.org/wiki/Shrek_the_Third",
+   "k": 100680,
+   "added": "2026-12-06"
+  },
+  {
+   "d": 2,
+   "q": "Şrek 4 (Mutlu Sonsuza Dek) hangi yıl vizyona girdi?",
+   "a": [
+    "2010",
+    "2009",
+    "2011",
+    "2012"
+   ],
+   "tf": false,
+   "oops": "Rumpelstiltskin senin yılını da silmiş gibi.",
+   "src": "https://en.wikipedia.org/wiki/Shrek_Forever_After",
+   "k": 100681,
+   "added": "2026-12-06"
+  },
+  {
+   "d": 3,
+   "q": "İlk Şrek filmini Andrew Adamson ile birlikte kim yönetti?",
+   "a": [
+    "Vicky Jenson",
+    "Kelly Asbury",
+    "Conrad Vernon",
+    "Raman Hui"
+   ],
+   "tf": false,
+   "oops": "Yönetmen koltuğu bu cevaba gıcırdadı.",
+   "src": "https://en.wikipedia.org/wiki/List_of_characters_in_the_Shrek_franchise",
+   "k": 100682,
+   "added": "2026-12-06"
+  },
+  {
+   "d": 3,
+   "q": "Çizmeli Kedi: Son Dilek'i kim yönetmiştir?",
+   "a": [
+    "Joel Crawford",
+    "Chris Miller",
+    "Mike Mitchell",
+    "Andrew Adamson"
+   ],
+   "tf": false,
+   "oops": "Bu cevap kedinin dokuz canından birini götürdü.",
+   "src": "https://en.wikipedia.org/wiki/Puss_in_Boots:_The_Last_Wish",
+   "k": 100683,
+   "added": "2026-12-06"
+  },
+  {
+   "d": 3,
+   "q": "Orijinal dilde Pinokyo'ya kim ses verir?",
+   "a": [
+    "Cody Cameron",
+    "Conrad Vernon",
+    "Walt Dohrn",
+    "Chris Miller"
+   ],
+   "tf": false,
+   "oops": "Pinokyo'nun burnu bu cevapla bir karış uzadı.",
+   "src": "https://en.wikipedia.org/wiki/List_of_characters_in_the_Shrek_franchise",
+   "k": 100684,
+   "added": "2026-12-06"
   }
  ],
- "updated": "2026-11-16"
+ "updated": "2026-12-06"
 }

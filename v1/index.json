@@ -1,5 +1,5 @@
 {
- "nextKey": 100675,
+ "nextKey": 100685,
  "counts": {
   "titanik": 40,
   "harrypotter": 40,
@@ -16,7 +16,7 @@
   "karlarulkesi": 40,
   "oyuncakhikayesi": 40,
   "tersyuz": 40,
-  "shrek": 30,
+  "shrek": 40,
   "nemo": 30,
   "buzdevri": 30,
   "sonic": 10,
@@ -40,7 +40,7 @@
   "karlarulkesi": "2026-12-03",
   "oyuncakhikayesi": "2026-12-04",
   "tersyuz": "2026-12-05",
-  "shrek": "2026-11-16",
+  "shrek": "2026-12-06",
   "nemo": "2026-11-16",
   "buzdevri": "2026-11-16",
   "sonic": "2026-11-17",
@@ -49,6 +49,13 @@
   "ezel": "2026-11-20"
  },
  "history": [
+  {
+   "at": "2026-12-06T01:22:26.240Z",
+   "id": "shrek",
+   "added": 10,
+   "rejected": 1,
+   "ok": true
+  },
   {
    "at": "2026-12-05T01:17:04.367Z",
    "id": "tersyuz",
@@ -344,13 +351,13 @@
    "ok": true
   }
  ],
- "updated": "2026-12-05T01:21:13.039Z",
+ "updated": "2026-12-06T01:23:58.276Z",
  "last": {
-  "at": "2026-12-05T01:17:04.367Z",
-  "id": "tersyuz",
+  "at": "2026-12-06T01:22:26.240Z",
+  "id": "shrek",
   "added": 10,
   "rejected": 1,
   "ok": true
  },
- "lastDaily": "2026-12-05"
+ "lastDaily": "2026-12-06"
 }
