@@ -446,7 +446,153 @@
    "src": "https://disney.fandom.com/wiki/Finding_Nemo",
    "k": 100462,
    "added": "2026-11-16"
+  },
+  {
+   "d": 1,
+   "q": "Kayıp Balık Dori'de Dori sonunda annesi ve babasına kavuşur.",
+   "a": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "tf": true,
+   "oops": "Dori bunu da unuttu, ama biz hatırlatalım: kavuşuyor!",
+   "src": "https://en.wikipedia.org/wiki/Finding_Dory",
+   "k": 100685,
+   "added": "2026-12-07"
+  },
+  {
+   "d": 1,
+   "q": "Kayıp Balık Nemo'nun sonunda Marlin, oğlu Nemo'ya kavuşur.",
+   "a": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "tf": true,
+   "oops": "Marlin'in bunca yüzmesi boşuna olamazdı!",
+   "src": "https://www.imdb.com/title/tt0266543/",
+   "k": 100686,
+   "added": "2026-12-07"
+  },
+  {
+   "d": 1,
+   "q": "Dori hangi türden bir balıktır?",
+   "a": [
+    "Mavi cerrah balığı",
+    "Palyaço balığı",
+    "Melek balığı",
+    "Kelebek balığı"
+   ],
+   "tf": false,
+   "oops": "Yüzmeye devam et, bir dahaki sefere tutturursun!",
+   "src": "https://en.wikipedia.org/wiki/Dory_(Finding_Nemo)",
+   "k": 100687,
+   "added": "2026-12-07"
+  },
+  {
+   "d": 2,
+   "q": "Kayıp Balık Dori'de Dori'nin annesi Jenny'yi orijinal seste hangi oyuncu seslendirir?",
+   "a": [
+    "Diane Keaton",
+    "Sigourney Weaver",
+    "Meryl Streep",
+    "Kaitlin Olson"
+   ],
+   "tf": false,
+   "oops": "Jenny bu cevaba üzülür, ona bir kabuk yolu çizelim!",
+   "src": "https://en.wikipedia.org/wiki/Finding_Dory",
+   "k": 100688,
+   "added": "2026-12-07"
+  },
+  {
+   "d": 2,
+   "q": "Kayıp Balık Dori'de Dori'nin babası Charlie'yi orijinal seste hangi oyuncu seslendirir?",
+   "a": [
+    "Eugene Levy",
+    "Albert Brooks",
+    "Ty Burrell",
+    "Willem Dafoe"
+   ],
+   "tf": false,
+   "oops": "Charlie kabuklarını toplayıp bekliyor, tekrar dene!",
+   "src": "https://en.wikipedia.org/wiki/Finding_Dory",
+   "k": 100689,
+   "added": "2026-12-07"
+  },
+  {
+   "d": 2,
+   "q": "Kayıp Balık Nemo'nun yönetmeni Andrew Stanton'a yardımcı yönetmen olarak kim eşlik etti?",
+   "a": [
+    "Lee Unkrich",
+    "Pete Docter",
+    "Brad Bird",
+    "John Lasseter"
+   ],
+   "tf": false,
+   "oops": "Yönetmen koltuğu biraz kalabalıkmış, tekrar bak!",
+   "src": "https://en.wikipedia.org/wiki/Lee_Unkrich",
+   "k": 100690,
+   "added": "2026-12-07"
+  },
+  {
+   "d": 2,
+   "q": "Akvaryumdaki çizgili balık Deb, camdaki yansımasına hangi adı verir?",
+   "a": [
+    "Flo",
+    "Lola",
+    "Dora",
+    "Nina"
+   ],
+   "tf": false,
+   "oops": "Deb yansımasına küsmüş, sen de adını unuttun!",
+   "src": "https://pixar.fandom.com/wiki/Deb",
+   "k": 100691,
+   "added": "2026-12-07"
+  },
+  {
+   "d": 3,
+   "q": "Kayıp Balık Dori'nin yönetmen yardımcısı kimdir?",
+   "a": [
+    "Angus MacLane",
+    "Lee Unkrich",
+    "Pete Docter",
+    "Brad Bird"
+   ],
+   "tf": false,
+   "oops": "Perde arkasında Dori gibi kaybolmuşsun!",
+   "src": "https://www.allmovie.com/movie/finding-dory-am15827",
+   "k": 100692,
+   "added": "2026-12-07"
+  },
+  {
+   "d": 3,
+   "q": "Kayıp Balık Dori'de Nemo'yu orijinal seste hangi genç oyuncu seslendirir?",
+   "a": [
+    "Hayden Rolence",
+    "Alexander Gould",
+    "Sloane Murray",
+    "Nicholas Bird"
+   ],
+   "tf": false,
+   "oops": "Nemo'nun sesi de küçük yüzgeci kadar az bilinir!",
+   "src": "https://en.wikipedia.org/wiki/Finding_Dory",
+   "k": 100693,
+   "added": "2026-12-07"
+  },
+  {
+   "d": 3,
+   "q": "Kayıp Balık Dori'de yavru Dori'yi orijinal seste hangi oyuncu seslendirir?",
+   "a": [
+    "Sloane Murray",
+    "Hayden Rolence",
+    "Kaitlin Olson",
+    "Ty Burrell"
+   ],
+   "tf": false,
+   "oops": "Minik Dori'nin sesini kaçırdın, yine de çok tatlısın!",
+   "src": "https://en.wikipedia.org/wiki/Finding_Dory",
+   "k": 100694,
+   "added": "2026-12-07"
   }
  ],
- "updated": "2026-11-16"
+ "updated": "2026-12-07"
 }
