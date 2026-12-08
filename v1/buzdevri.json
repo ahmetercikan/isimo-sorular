@@ -446,7 +446,157 @@
    "src": "https://en.wikipedia.org/wiki/Ice_Age:_Collision_Course",
    "k": 100492,
    "added": "2026-11-16"
+  },
+  {
+   "d": 1,
+   "q": "Buz Devri serisinde Manny nasıl bir karakterdir?",
+   "a": [
+    "Huysuz ve temkinli",
+    "Neşeli ve haylaz",
+    "Korkak ve utangaç",
+    "Hırslı ve kavgacı"
+   ],
+   "tf": false,
+   "oops": "Manny bu cevaba da somurtup 'hayır' derdi.",
+   "src": "https://en.wikipedia.org/wiki/Ice_Age_(2002_film)",
+   "k": 100695,
+   "added": "2026-12-08"
+  },
+  {
+   "d": 1,
+   "q": "Buz Devri 2 hangi yıl vizyona girdi?",
+   "a": [
+    "2006",
+    "2004",
+    "2008",
+    "2005"
+   ],
+   "tf": false,
+   "oops": "Buzullar bile senden hızlı eridi!",
+   "src": "https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown",
+   "k": 100696,
+   "added": "2026-12-08"
+  },
+  {
+   "d": 1,
+   "q": "Ellie'nin eşi kimdir?",
+   "a": [
+    "Manny",
+    "Diego",
+    "Sid",
+    "Julian"
+   ],
+   "tf": false,
+   "oops": "Sid duysa çok sevinirdi ama yok.",
+   "src": "https://en.wikipedia.org/wiki/Ice_Age:_Continental_Drift",
+   "k": 100697,
+   "added": "2026-12-08"
+  },
+  {
+   "d": 2,
+   "q": "İlk Buz Devri filmini yöneten isimlerden biri kimdir?",
+   "a": [
+    "Chris Wedge",
+    "Brad Bird",
+    "Eric Darnell",
+    "Andrew Adamson"
+   ],
+   "tf": false,
+   "oops": "Yönetmen koltuğu buz gibi soğudu.",
+   "src": "https://en.wikipedia.org/wiki/Ice_Age_(2002_film)",
+   "k": 100698,
+   "added": "2026-12-08"
+  },
+  {
+   "d": 2,
+   "q": "Orijinal dilde Buz Devri 3'te Buck'ı kim seslendirir?",
+   "a": [
+    "Simon Pegg",
+    "Jim Carrey",
+    "Rowan Atkinson",
+    "Ricky Gervais"
+   ],
+   "tf": false,
+   "oops": "Buck seni tek gözüyle süzdü.",
+   "src": "https://en.wikipedia.org/wiki/Ice_Age:_Dawn_of_the_Dinosaurs",
+   "k": 100699,
+   "added": "2026-12-08"
+  },
+  {
+   "d": 2,
+   "q": "Orijinal dilde Buz Devri 4'te Kaptan Gutt'u kim seslendirir?",
+   "a": [
+    "Peter Dinklage",
+    "Ben Kingsley",
+    "Ian McShane",
+    "Jason Statham"
+   ],
+   "tf": false,
+   "oops": "Kaptan seni tahtasından denize attı.",
+   "src": "https://en.wikipedia.org/wiki/Ice_Age:_Continental_Drift",
+   "k": 100700,
+   "added": "2026-12-08"
+  },
+  {
+   "d": 2,
+   "q": "Orijinal dilde Buz Devri 2'de Eddie'yi hangi oyuncu seslendirir?",
+   "a": [
+    "Josh Peck",
+    "Jesse Eisenberg",
+    "Zac Efron",
+    "Daniel Radcliffe"
+   ],
+   "tf": false,
+   "oops": "Eddie bu cevapta ölü taklidi yaptı.",
+   "src": "https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown",
+   "k": 100701,
+   "added": "2026-12-08"
+  },
+  {
+   "d": 3,
+   "q": "Buz Devri 2'yi yöneten isim kimdir?",
+   "a": [
+    "Carlos Saldanha",
+    "Steve Martino",
+    "Mike Thurmeier",
+    "Tim Johnson"
+   ],
+   "tf": false,
+   "oops": "Bu soruyu Scrat da kaçırırdı.",
+   "src": "https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown",
+   "k": 100702,
+   "added": "2026-12-08"
+  },
+  {
+   "d": 3,
+   "q": "Buz Devri 3'te Buck'ın peşindeki dev beyaz dinozor Rudy hangi türdendir?",
+   "a": [
+    "Baryonyx",
+    "Spinosaurus",
+    "Allosaurus",
+    "Velociraptor"
+   ],
+   "tf": false,
+   "oops": "Rudy bu cevaba da kükredi.",
+   "src": "https://iceage.fandom.com/wiki/Buck",
+   "k": 100703,
+   "added": "2026-12-08"
+  },
+  {
+   "d": 3,
+   "q": "Orijinal dilde Buz Devri 2'deki dolandırıcı Fast Tony'yi kim seslendirir?",
+   "a": [
+    "Jay Leno",
+    "David Letterman",
+    "Conan O'Brien",
+    "Jimmy Fallon"
+   ],
+   "tf": false,
+   "oops": "Fast Tony sana bir kamış satmak istedi.",
+   "src": "https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown",
+   "k": 100704,
+   "added": "2026-12-08"
   }
  ],
- "updated": "2026-11-16"
+ "updated": "2026-12-08"
 }
