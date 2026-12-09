@@ -148,7 +148,157 @@
    "src": "https://en.wikipedia.org/wiki/Shadow_the_Hedgehog",
    "k": 100502,
    "added": "2026-11-17"
+  },
+  {
+   "d": 1,
+   "q": "Tom Wachowski'nin eşinin adı nedir?",
+   "a": [
+    "Maddie",
+    "Rachel",
+    "Maria",
+    "Jojo"
+   ],
+   "tf": false,
+   "oops": "Tom'un eşini karıştırırsan evde kızarsın!",
+   "src": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(film)",
+   "k": 100705,
+   "added": "2026-12-09"
+  },
+  {
+   "d": 1,
+   "q": "Dr. Robotnik'in en büyük hayali nedir?",
+   "a": [
+    "Dünyaya hükmetmek",
+    "Sonic'i evlat edinmek",
+    "Belediye başkanı olmak",
+    "Mantar Gezegeni'nde yaşamak"
+   ],
+   "tf": false,
+   "oops": "Robotnik bu cevaba bıyık altından güler!",
+   "src": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2_(film)",
+   "k": 100706,
+   "added": "2026-12-09"
+  },
+  {
+   "d": 2,
+   "q": "İlk filmde Sonic, mağarasında ne okuyarak vakit geçirir?",
+   "a": [
+    "Çizgi roman",
+    "Ansiklopedi",
+    "Gazete",
+    "Yemek kitabı"
+   ],
+   "tf": false,
+   "oops": "Sonic'in rafı süper kahraman dolu, çizgi roman demeliydin!",
+   "src": "https://sonic.fandom.com/wiki/Sonic_the_Hedgehog_(film)/Transcript",
+   "k": 100707,
+   "added": "2026-12-09"
+  },
+  {
+   "d": 2,
+   "q": "Shadow'un zamanı ve mekânı büküp ışınlanmasını sağlayan yeteneğinin adı nedir?",
+   "a": [
+    "Chaos Control",
+    "Super Spin",
+    "Blue Blur",
+    "Ring Dash"
+   ],
+   "tf": false,
+   "oops": "Kontrol sende değil, Shadow'da!",
+   "src": "https://sonic.fandom.com/wiki/Chaos_Control_(Paramount)",
+   "k": 100708,
+   "added": "2026-12-09"
+  },
+  {
+   "d": 2,
+   "q": "İlk filmde Tom, Sonic'le San Francisco yolculuğuna hangi tür araçla çıkar?",
+   "a": [
+    "Kamyonet",
+    "Motosiklet",
+    "Otobüs",
+    "Küçük uçak"
+   ],
+   "tf": false,
+   "oops": "Sonic koşmayı bırakıp yola koyuldu, sen de aracı bulamadın!",
+   "src": "https://www.imdb.com/title/tt3794354/plotsummary/",
+   "k": 100709,
+   "added": "2026-12-09"
+  },
+  {
+   "d": 3,
+   "q": "Sonic 2 ve Sonic 3'ün senaryosunu Pat Casey ve Josh Miller ile birlikte kim yazmıştır?",
+   "a": [
+    "John Whittington",
+    "Jeff Fowler",
+    "Neal Moritz",
+    "Evan Daugherty"
+   ],
+   "tf": false,
+   "oops": "Senaryo ekibini kaçırdın, kalem hızlı çıktı!",
+   "src": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3_(film)",
+   "k": 100710,
+   "added": "2026-12-09"
+  },
+  {
+   "d": 3,
+   "q": "Sonic 3'te genç Maria'yı hangi oyuncu canlandırır?",
+   "a": [
+    "Alyla Browne",
+    "Natasha Rothwell",
+    "Krysten Ritter",
+    "Tika Sumpter"
+   ],
+   "tf": false,
+   "oops": "Maria'yı bulamadın, Shadow da üzüldü!",
+   "src": "https://en.wikipedia.org/wiki/Alyla_Browne",
+   "k": 100711,
+   "added": "2026-12-09"
+  },
+  {
+   "d": 3,
+   "q": "İlk filmde Longclaw'ı hangi seslendirme sanatçısı seslendirir?",
+   "a": [
+    "Donna Jay Fulks",
+    "Colleen O'Shaughnessey",
+    "Natasha Rothwell",
+    "Krysten Ritter"
+   ],
+   "tf": false,
+   "oops": "Baykuş bile bunu bilir, sen hâlâ uçuyorsun!",
+   "src": "https://en.wikipedia.org/wiki/Donna_J._Fulks",
+   "k": 100712,
+   "added": "2026-12-09"
+  },
+  {
+   "d": 3,
+   "q": "İlk filmde duyulan \"Speed Me Up\" şarkısını hangi sanatçı seslendirir?",
+   "a": [
+    "Wiz Khalifa",
+    "Kid Cudi",
+    "Coolio",
+    "Post Malone"
+   ],
+   "tf": false,
+   "oops": "Şarkıyı tutturamadın, tempo yetmedi!",
+   "src": "https://open.spotify.com/playlist/47lJytJ2vfaenGFx9uLIGz",
+   "k": 100713,
+   "added": "2026-12-09"
+  },
+  {
+   "d": 3,
+   "q": "Sonic 2'nin şarkılarından \"Stars in the Sky\"ı hangi sanatçı söyler?",
+   "a": [
+    "Kid Cudi",
+    "Wiz Khalifa",
+    "Coolio",
+    "Post Malone"
+   ],
+   "tf": false,
+   "oops": "Yıldızlar kaydı, cevap da kaydı!",
+   "src": "https://music.apple.com/us/album/stars-in-the-sky-from-sonic-the-hedgehog-2-single/1615438378",
+   "k": 100714,
+   "added": "2026-12-09"
   }
  ],
- "updated": "2026-11-17"
+ "updated": "2026-12-09"
 }
