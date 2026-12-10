@@ -150,7 +150,155 @@
    "src": "https://en.wikipedia.org/wiki/Melanie_Zanetti",
    "k": 100512,
    "added": "2026-11-18"
+  },
+  {
+   "d": 1,
+   "q": "Bluey'nin tüyleri ağırlıklı olarak hangi renktir?",
+   "a": [
+    "Mavi",
+    "Kırmızı",
+    "Yeşil",
+    "Mor"
+   ],
+   "tf": false,
+   "oops": "İsmi 'Bluey'. Ucuz atlattın, ama bu sefer atlatamadın!",
+   "src": "https://en.wikipedia.org/wiki/List_of_Bluey_characters",
+   "k": 100715,
+   "added": "2026-12-10"
+  },
+  {
+   "d": 1,
+   "q": "Bluey'nin babası Bandit hangi cins köpektir?",
+   "a": [
+    "Mavi Heeler",
+    "Kırmızı Heeler",
+    "Border Collie",
+    "Labrador"
+   ],
+   "tf": false,
+   "oops": "Bandit'in kuyruğu bile bu cevaba kızdı.",
+   "src": "https://en.wikipedia.org/wiki/Bandit_Heeler",
+   "k": 100716,
+   "added": "2026-12-10"
+  },
+  {
+   "d": 1,
+   "q": "Bluey çizgi dizisi 2018 yılında yayınlanmaya başlamıştır.",
+   "a": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "tf": true,
+   "oops": "Zaman makinesi gerekirse Bandit'in robotunu ödünç alabilirsin.",
+   "src": "https://en.wikipedia.org/wiki/List_of_Bluey_episodes",
+   "k": 100717,
+   "added": "2026-12-10"
+  },
+  {
+   "d": 2,
+   "q": "Bluey dizisini yapan Ludo Studio hangi şehirdedir?",
+   "a": [
+    "Brisbane",
+    "Sidney",
+    "Melbourne",
+    "Perth"
+   ],
+   "tf": false,
+   "oops": "Stüdyo da aile gibi Brisbane'de, haritaya bir daha bak.",
+   "src": "https://en.wikipedia.org/wiki/Ludo_Studio",
+   "k": 100718,
+   "added": "2026-12-10"
+  },
+  {
+   "d": 2,
+   "q": "Dizinin ilk bölümünün adı aşağıdakilerden hangisidir?",
+   "a": [
+    "Sihirli Ksilofon",
+    "Çöp Gecesi",
+    "Bebek Yarışı",
+    "Hastane"
+   ],
+   "tf": false,
+   "oops": "İlk bölümü kaçırdın, geri sarmak için ksilofonu çal!",
+   "src": "https://en.wikipedia.org/wiki/List_of_Bluey_episodes",
+   "k": 100719,
+   "added": "2026-12-10"
+  },
+  {
+   "d": 2,
+   "q": "Bluey dizisi ilk kez hangi ay yayınlandı?",
+   "a": [
+    "Ekim",
+    "Ocak",
+    "Nisan",
+    "Temmuz"
+   ],
+   "tf": false,
+   "oops": "Takvim de balon gibi, yere düşürme!",
+   "src": "https://en.wikipedia.org/wiki/List_of_Bluey_episodes",
+   "k": 100720,
+   "added": "2026-12-10"
+  },
+  {
+   "d": 2,
+   "q": "Uzun özel bölüm 'The Sign' hangi yıl yayınlandı?",
+   "a": [
+    "2024",
+    "2021",
+    "2019",
+    "2026"
+   ],
+   "tf": false,
+   "oops": "Tabelayı yanlış yöne okudun!",
+   "src": "https://en.wikipedia.org/wiki/The_Sign_(Bluey)",
+   "k": 100721,
+   "added": "2026-12-10"
+  },
+  {
+   "d": 3,
+   "q": "'Büyükanneler' oyununda Bluey hangi büyükanneyi canlandırır?",
+   "a": [
+    "Janet",
+    "Rita",
+    "Chris",
+    "Brandy"
+   ],
+   "tf": false,
+   "oops": "Rita Bingo'ydu, bu sefer Janet'i kaçırdın.",
+   "src": "https://blueypedia.fandom.com/wiki/Grannies",
+   "k": 100722,
+   "added": "2026-12-10"
+  },
+  {
+   "d": 3,
+   "q": "Bluey'in ortak yapımcılarından biri olan, Avustralya dışındaki kuruluş hangisidir?",
+   "a": [
+    "BBC Studios",
+    "Pixar",
+    "Nickelodeon",
+    "Cartoon Network"
+   ],
+   "tf": false,
+   "oops": "Yanlış kanal! Uzaktan kumandayı Bandit'e ver.",
+   "src": "https://www.c21media.net/screenings/ScreenQueensland/bluey-%E2%80%93-ludo-studio-abc-bbc-studios/18430/",
+   "k": 100723,
+   "added": "2026-12-10"
+  },
+  {
+   "d": 3,
+   "q": "'The Sign' özel bölümü yaklaşık kaç dakika sürer?",
+   "a": [
+    "28",
+    "7",
+    "15",
+    "45"
+   ],
+   "tf": false,
+   "oops": "Normal bölümden uzun, ama bu kadar da değil!",
+   "src": "https://en.wikipedia.org/wiki/The_Sign_(Bluey)",
+   "k": 100724,
+   "added": "2026-12-10"
   }
  ],
- "updated": "2026-11-18"
+ "updated": "2026-12-10"
 }
