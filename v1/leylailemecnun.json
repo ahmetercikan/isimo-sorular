@@ -60,7 +60,157 @@
    "src": "https://tr.wikipedia.org/wiki/Sen_Ayd%C4%B1nlat%C4%B1rs%C4%B1n_Geceyi",
    "k": 100516,
    "added": "2026-11-19"
+  },
+  {
+   "d": 1,
+   "q": "Mecnun'un rüyalarındaki bilge kişinin adındaki \"Ak\", sakalının neyini anlatır?",
+   "a": [
+    "Rengini",
+    "Uzunluğunu",
+    "Kokusunu",
+    "Sertliğini"
+   ],
+   "tf": false,
+   "oops": "Dede'nin sakalı kadar net bir soruydu, kaçırmamalıydın!",
+   "src": "https://en.wikipedia.org/wiki/Leyla_and_Mecnun",
+   "k": 100725,
+   "added": "2026-12-11"
+  },
+  {
+   "d": 1,
+   "q": "Kireçburnu'na konuk olan Behzat Ç. hangi meslekten bir karakterdir?",
+   "a": [
+    "Polis",
+    "Doktor",
+    "Avukat",
+    "Gazeteci"
+   ],
+   "tf": false,
+   "oops": "Behzat Ç. rozetini gösterse de seni tutuklamaz, merak etme.",
+   "src": "https://tr.wikipedia.org/wiki/Leyla_ile_Mecnun_karakterleri_listesi",
+   "k": 100726,
+   "added": "2026-12-11"
+  },
+  {
+   "d": 1,
+   "q": "Erdal Bakkal'ın rüyasında ülkemizi temsil ettikleri Eurovision hangi tür bir yarışmadır?",
+   "a": [
+    "Şarkı yarışması",
+    "Spor müsabakası",
+    "Yemek yarışması",
+    "Bilgi yarışması"
+   ],
+   "tf": false,
+   "oops": "Bu soruda mikrofon sende ama nota yanlış çıktı.",
+   "src": "https://tr.wikipedia.org/wiki/Erdal_Bakkal",
+   "k": 100727,
+   "added": "2026-12-11"
+  },
+  {
+   "d": 2,
+   "q": "Yılbaşı bölümünde Noel Baba'yı canlandıran Halit Akçatepe hangi sinema dönemiyle anılır?",
+   "a": [
+    "Yeşilçam",
+    "Yeni Türk Sineması",
+    "Sessiz sinema",
+    "Cumhuriyet öncesi tiyatro"
+   ],
+   "tf": false,
+   "oops": "Noel Baba bile hediye olarak doğru cevabı bırakmıştı!",
+   "src": "https://www.imdb.com/title/tt1831164/characters/nm0015145",
+   "k": 100728,
+   "added": "2026-12-11"
+  },
+  {
+   "d": 2,
+   "q": "Uzay gemisi parçası olduğu söylenen gök taşının düştüğü Ordu, hangi coğrafi bölgededir?",
+   "a": [
+    "Karadeniz",
+    "Ege",
+    "Akdeniz",
+    "İç Anadolu"
+   ],
+   "tf": false,
+   "oops": "Gök taşı rotasını şaşırmadı, sen şaşırdın.",
+   "src": "https://tr.wikipedia.org/wiki/Ordu_(il)",
+   "k": 100729,
+   "added": "2026-12-11"
+  },
+  {
+   "d": 2,
+   "q": "Leyla ile Ömer'in gittiği, Mecnun'un onları aradığı Niğde hangi bölgededir?",
+   "a": [
+    "İç Anadolu",
+    "Karadeniz",
+    "Marmara",
+    "Güneydoğu Anadolu"
+   ],
+   "tf": false,
+   "oops": "Mecnun gibi sen de yanlış yöne koştun.",
+   "src": "https://tr.wikipedia.org/wiki/%C4%B0%C3%A7_Anadolu_B%C3%B6lgesi",
+   "k": 100730,
+   "added": "2026-12-11"
+  },
+  {
+   "d": 2,
+   "q": "İsmail Abi'nin eski aşkı Şekerpare'yi aramaya gittiği İzmir hangi bölgededir?",
+   "a": [
+    "Ege",
+    "Marmara",
+    "Akdeniz",
+    "Karadeniz"
+   ],
+   "tf": false,
+   "oops": "İsmail Abi bile haritaya senden iyi bakıyor.",
+   "src": "https://tr.wikipedia.org/wiki/%C4%B0smail_Abi",
+   "k": 100731,
+   "added": "2026-12-11"
+  },
+  {
+   "d": 3,
+   "q": "Dizide Mecnun'a \"Sende Mecnun'luk istidadı yok\" diyen Fuzuli yaklaşık hangi yüzyılda yaşamıştır?",
+   "a": [
+    "16. yüzyıl",
+    "12. yüzyıl",
+    "14. yüzyıl",
+    "19. yüzyıl"
+   ],
+   "tf": false,
+   "oops": "Zaman yolculuğu yaptın ama durak yanlış çıktı.",
+   "src": "https://tr.wikipedia.org/wiki/Fuz%C3%BBl%C3%AE",
+   "k": 100732,
+   "added": "2026-12-11"
+  },
+  {
+   "d": 3,
+   "q": "Mecnun, Yavuz ve İsmail'in Masal Çiçeği için yola çıktığı Kaf Dağı, efsanelerde nasıl anlatılır?",
+   "a": [
+    "Dünyayı çevreleyen dağ",
+    "Denizin dibindeki dağ",
+    "Gökyüzündeki ada",
+    "Çölün ortasındaki vaha"
+   ],
+   "tf": false,
+   "oops": "Kaf Dağı'na çıkmadan düştün, kolay gelsin.",
+   "src": "https://tr.wikipedia.org/wiki/Kaf_Da%C4%9F%C4%B1",
+   "k": 100733,
+   "added": "2026-12-11"
+  },
+  {
+   "d": 3,
+   "q": "Mecnun'un geçmişten getirdiği Dostoyevski hangi şehirde doğmuştur?",
+   "a": [
+    "Moskova",
+    "Petersburg",
+    "Kiev",
+    "Varşova"
+   ],
+   "tf": false,
+   "oops": "Dostoyevski bile bu cevaba \"Suç ve Ceza\" derdi.",
+   "src": "https://www.birgun.net/haber/dostoyevski-kimdir-fyodor-dostoyevski-nin-eserleri-nelerdir-dostoyevski-nin-hayati-ve-biyografisi-563386",
+   "k": 100734,
+   "added": "2026-12-11"
   }
  ],
- "updated": "2026-11-19"
+ "updated": "2026-12-11"
 }

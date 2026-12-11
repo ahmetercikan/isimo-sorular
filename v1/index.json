@@ -1,5 +1,5 @@
 {
- "nextKey": 100725,
+ "nextKey": 100735,
  "counts": {
   "titanik": 40,
   "harrypotter": 40,
@@ -21,7 +21,7 @@
   "buzdevri": 40,
   "sonic": 20,
   "bluey": 20,
-  "leylailemecnun": 4,
+  "leylailemecnun": 14,
   "ezel": 10
  },
  "lastAt": {
@@ -45,10 +45,17 @@
   "buzdevri": "2026-12-08",
   "sonic": "2026-12-09",
   "bluey": "2026-12-10",
-  "leylailemecnun": "2026-11-19",
+  "leylailemecnun": "2026-12-11",
   "ezel": "2026-11-20"
  },
  "history": [
+  {
+   "at": "2026-12-11T01:22:40.602Z",
+   "id": "leylailemecnun",
+   "added": 10,
+   "rejected": 6,
+   "ok": true
+  },
   {
    "at": "2026-12-10T01:18:24.366Z",
    "id": "bluey",
@@ -379,13 +386,13 @@
    "ok": true
   }
  ],
- "updated": "2026-12-10T01:23:37.679Z",
+ "updated": "2026-12-11T01:26:38.224Z",
  "last": {
-  "at": "2026-12-10T01:18:24.366Z",
-  "id": "bluey",
+  "at": "2026-12-11T01:22:40.602Z",
+  "id": "leylailemecnun",
   "added": 10,
-  "rejected": 2,
+  "rejected": 6,
   "ok": true
  },
- "lastDaily": "2026-12-10"
+ "lastDaily": "2026-12-11"
 }
