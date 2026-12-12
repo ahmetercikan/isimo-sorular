@@ -150,7 +150,157 @@
    "src": "https://en.wikipedia.org/wiki/Tuncel_Kurtiz",
    "k": 100526,
    "added": "2026-11-20"
+  },
+  {
+   "d": 2,
+   "q": "Kenan İmirzalıoğlu, Ezel'den sonra Ay Yapım'ın hangi dizisinde başrolde oynadı?",
+   "a": [
+    "Karadayı",
+    "Kuzey Güney",
+    "Fatmagül'ün Suçu Ne?",
+    "Medcezir"
+   ],
+   "tf": false,
+   "oops": "Mahir Karadayı seni duysa kaşını kaldırırdı.",
+   "src": "https://en.wikipedia.org/wiki/Karaday%C4%B1",
+   "k": 100735,
+   "added": "2026-12-12"
+  },
+  {
+   "d": 2,
+   "q": "Ezel'de Sekiz'i canlandıran Kıvanç Tatlıtuğ, Ezel'den sonra hangi dizide Kuzey'i canlandırdı?",
+   "a": [
+    "Kuzey Güney",
+    "Karadayı",
+    "Aşk-ı Memnu",
+    "Yaprak Dökümü"
+   ],
+   "tf": false,
+   "oops": "Kuzey'i bulamadın, pusula lazım sana!",
+   "src": "https://en.wikipedia.org/wiki/K%C4%B1van%C3%A7_Tatl%C4%B1tu%C4%9F",
+   "k": 100736,
+   "added": "2026-12-12"
+  },
+  {
+   "d": 3,
+   "q": "Ezel'de Sekiz'i canlandıran Kıvanç Tatlıtuğ hangi şehirde doğdu?",
+   "a": [
+    "Adana",
+    "Ankara",
+    "İzmir",
+    "Mersin"
+   ],
+   "tf": false,
+   "oops": "Doğum yerini şaşırdın, Sekiz bile şaşırırdı.",
+   "src": "https://en.wikipedia.org/wiki/K%C4%B1van%C3%A7_Tatl%C4%B1tu%C4%9F",
+   "k": 100737,
+   "added": "2026-12-12"
+  },
+  {
+   "d": 1,
+   "q": "Dizinin adı olan \"ezel\" sözcüğü Türkçede ne anlama gelir?",
+   "a": [
+    "Başlangıcı olmayan zaman",
+    "Sonu olmayan zaman",
+    "Karanlık gece",
+    "Kaçınılmaz son"
+   ],
+   "tf": false,
+   "oops": "Ezel'in başı yokmuş; senin cevabın da başından yanlış çıktı.",
+   "src": "https://sozluk.ttk.gov.tr/detay/10808/Ezel-(%EF%BA%8D%EF%BA%AF%EF%BB%9D)",
+   "k": 100738,
+   "added": "2026-12-12"
+  },
+  {
+   "d": 1,
+   "q": "Ezel dizisinin hikâyesinin ana teması hangisidir?",
+   "a": [
+    "İntikam",
+    "Miras kavgası",
+    "Gizli aşk",
+    "Aile birliği"
+   ],
+   "tf": false,
+   "oops": "Bu soruda intikam yok ama cevabı sende kaldı.",
+   "src": "https://onedio.com/haber/ezel-konusu-nedir-ezel-dizisi-oyunculari-ve-tum-detaylar-1287435",
+   "k": 100739,
+   "added": "2026-12-12"
+  },
+  {
+   "d": 2,
+   "q": "Haluk Bilginer, Uluslararası Emmy En İyi Erkek Oyuncu ödülünü hangi diziyle kazandı?",
+   "a": [
+    "Şahsiyet",
+    "Ezel",
+    "Muhteşem Yüzyıl",
+    "Kuzey Güney"
+   ],
+   "tf": false,
+   "oops": "Emmy heykelciği bu cevaptan sonra rafa geri döndü.",
+   "src": "https://www.duvarenglish.com/culture/2019/11/26/renowned-turkish-actor-haluk-bilginer-wins-emmy-award",
+   "k": 100740,
+   "added": "2026-12-12"
+  },
+  {
+   "d": 2,
+   "q": "Kenan İmirzalıoğlu hangi oyuncuyla evlidir?",
+   "a": [
+    "Sinem Kobal",
+    "Beren Saat",
+    "Tuba Büyüküstün",
+    "Hande Erçel"
+   ],
+   "tf": false,
+   "oops": "Magazin bölümünde bu hafta ders çalışman gerek.",
+   "src": "https://en.wikipedia.org/wiki/Sinem_Kobal",
+   "k": 100741,
+   "added": "2026-12-12"
+  },
+  {
+   "d": 3,
+   "q": "Haluk Bilginer, Nuri Bilge Ceylan'ın hangi filminde başrolü oynadı?",
+   "a": [
+    "Kış Uykusu",
+    "Üç Maymun",
+    "Uzak",
+    "Bir Zamanlar Anadolu'da"
+   ],
+   "tf": false,
+   "oops": "Kış uykusuna yattın galiba, cevap uyanınca gelir.",
+   "src": "https://en.wikipedia.org/wiki/Winter_Sleep_(film)",
+   "k": 100742,
+   "added": "2026-12-12"
+  },
+  {
+   "d": 3,
+   "q": "Haluk Bilginer, Şahsiyet dizisinde hangi karakteri canlandırır?",
+   "a": [
+    "Agâh Beyoğlu",
+    "Nedim Şimşek",
+    "Cevdet Koral",
+    "Selim Kaya"
+   ],
+   "tf": false,
+   "oops": "Agâh Bey bu cevaba sessizce kaşını kaldırdı.",
+   "src": "https://en.wikipedia.org/wiki/%C5%9Eahsiyet",
+   "k": 100743,
+   "added": "2026-12-12"
+  },
+  {
+   "d": 1,
+   "q": "Kenan İmirzalıoğlu, Ezel'den sonra Karadayı dizisinde hangi karakteri canlandırdı?",
+   "a": [
+    "Mahir",
+    "Kerem",
+    "Cevat",
+    "Sinan"
+   ],
+   "tf": false,
+   "oops": "Karadayı'yı kaçırdın, Mahir sana küstü.",
+   "src": "https://www.imdb.com/title/tt2339608/characters/nm1090070/",
+   "k": 100744,
+   "added": "2026-12-12"
   }
  ],
- "updated": "2026-11-20"
+ "updated": "2026-12-12"
 }
