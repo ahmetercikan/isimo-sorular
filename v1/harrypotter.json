@@ -600,7 +600,157 @@
    "src": "https://www.cinema.com/film/11197/harry-potter-and-the-deathly-hallows-part-i/cast.phtml",
    "k": 100536,
    "added": "2026-11-21"
+  },
+  {
+   "d": 1,
+   "q": "Ron Weasley'nin tek kız kardeşi kimdir?",
+   "a": [
+    "Ginny",
+    "Luna",
+    "Fleur",
+    "Cho"
+   ],
+   "tf": false,
+   "oops": "Weasley ailesinin tek kızını unutmak, kızıl saçlı bir suçtur!",
+   "src": "https://en.wikipedia.org/wiki/Ginny_Weasley",
+   "k": 100745,
+   "added": "2026-12-13"
+  },
+  {
+   "d": 1,
+   "q": "Hagrid, Hogwarts'ta hangi görevi yapar?",
+   "a": [
+    "Anahtar ve arazi bekçisi",
+    "Quidditch hakemi",
+    "Kütüphane görevlisi",
+    "Bahçıvan öğretmen"
+   ],
+   "tf": false,
+   "oops": "Hagrid bu soruyu duysa kocaman bir kahkaha atardı.",
+   "src": "https://movie-sounds.org/famous-movie-samples/quotes-with-sound-clips-from-harry-potter-and-the-sorcerer-s-stone/rubeus-hagrid-keeper-of-keys-and-grounds-at-hogwarts",
+   "k": 100746,
+   "added": "2026-12-13"
+  },
+  {
+   "d": 1,
+   "q": "İlk gelişlerinde birinci sınıf öğrencileri Hogwarts'a göl üzerinde neyle geçer?",
+   "a": [
+    "Küçük botlarla",
+    "Süpürgelerle",
+    "Büyük bir sandalla",
+    "Uçan arabalarla"
+   ],
+   "tf": false,
+   "oops": "Islanmamak için süpürge getirmiş olabilirsin ama kayığa bin!",
+   "src": "https://movies.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone/Transcript",
+   "k": 100747,
+   "added": "2026-12-13"
+  },
+  {
+   "d": 2,
+   "q": "Ginny Weasley'i hangi oyuncu canlandırır?",
+   "a": [
+    "Bonnie Wright",
+    "Katie Leung",
+    "Emma Roberts",
+    "Jessie Cave"
+   ],
+   "tf": false,
+   "oops": "Ginny bu cevaba sinirlenip yarasa-bela büyüsü yapabilir!",
+   "src": "https://en.wikipedia.org/wiki/Bonnie_Wright",
+   "k": 100748,
+   "added": "2026-12-13"
+  },
+  {
+   "d": 2,
+   "q": "Neville Longbottom'ı hangi oyuncu canlandırır?",
+   "a": [
+    "Matthew Lewis",
+    "Devon Murray",
+    "Alfie Enoch",
+    "Josh Herdman"
+   ],
+   "tf": false,
+   "oops": "Neville olsa cevabı unuturdu ama sen utanma!",
+   "src": "https://en.wikipedia.org/wiki/List_of_Harry_Potter_(film_series)_cast_members",
+   "k": 100749,
+   "added": "2026-12-13"
+  },
+  {
+   "d": 2,
+   "q": "Horace Slughorn'u hangi oyuncu canlandırır?",
+   "a": [
+    "Jim Broadbent",
+    "Michael Gambon",
+    "Kenneth Branagh",
+    "Jim Carter"
+   ],
+   "tf": false,
+   "oops": "Slughorn bile bunu Slug Kulübü'ne almazdı.",
+   "src": "https://www.rottentomatoes.com/m/harry_potter_and_the_half_blood_prince/cast-and-crew",
+   "k": 100750,
+   "added": "2026-12-13"
+  },
+  {
+   "d": 2,
+   "q": "Lucius Malfoy'u hangi oyuncu canlandırır?",
+   "a": [
+    "Jason Isaacs",
+    "Jude Law",
+    "Rufus Sewell",
+    "Tim Roth"
+   ],
+   "tf": false,
+   "oops": "Lucius sana uzun saçlı bir tebessümle bakıyor.",
+   "src": "https://en.wikipedia.org/wiki/Jason_Isaacs",
+   "k": 100751,
+   "added": "2026-12-13"
+  },
+  {
+   "d": 3,
+   "q": "Sırlar Odası'nda 16 yaşındaki Tom Riddle'ı hangi oyuncu canlandırır?",
+   "a": [
+    "Christian Coulson",
+    "Freddie Highmore",
+    "Eddie Redmayne",
+    "Tom Hiddleston"
+   ],
+   "tf": false,
+   "oops": "Günlüğe yazsan bile cevap çıkmazdı!",
+   "src": "https://screenrant.com/harry-potter-movies-voldemort-every-actor/",
+   "k": 100752,
+   "added": "2026-12-13"
+  },
+  {
+   "d": 3,
+   "q": "Melez Prens'te 11 yaşındaki Tom Riddle'ı hangi oyuncu canlandırır?",
+   "a": [
+    "Hero Fiennes-Tiffin",
+    "Asa Butterfield",
+    "Freddie Highmore",
+    "Jamie Bell"
+   ],
+   "tf": false,
+   "oops": "Yetimhane kapısından kovuldun gibi!",
+   "src": "https://en.wikipedia.org/wiki/Hero_Fiennes_Tiffin",
+   "k": 100753,
+   "added": "2026-12-13"
+  },
+  {
+   "d": 3,
+   "q": "Fleur Delacour'u hangi oyuncu canlandırır?",
+   "a": [
+    "Clémence Poésy",
+    "Léa Seydoux",
+    "Eva Green",
+    "Marion Cotillard"
+   ],
+   "tf": false,
+   "oops": "Beauxbatons'a değil, yanlış kapıya gittin!",
+   "src": "https://www.themoviedb.org/movie/12444-harry-potter-and-the-deathly-hallows-part-1/cast?language=en-US",
+   "k": 100754,
+   "added": "2026-12-13"
   }
  ],
- "updated": "2026-11-21"
+ "updated": "2026-12-13"
 }
