@@ -1,0 +1,426 @@
+{
+ "id": "hizliveofkeli",
+ "questions": [
+  {
+   "d": 1,
+   "q": "İlk Hızlı ve Öfkeli filminde Dominic Toretto'nun ekibi genelde ne tür araçlarla yarışır?",
+   "a": [
+    "Modifiye sokak yarışı arabalarıyla",
+    "Klasik at arabalarıyla",
+    "Zırhlı askeri kamyonlarla",
+    "Elektrikli otobüslerle"
+   ],
+   "tf": false,
+   "oops": "At arabasıyla çeyrek mil yarışı mı? Atın nalına turbo lazım!",
+   "src": "https://en.wikipedia.org/wiki/The_Fast_and_the_Furious_(2001_film)",
+   "k": 100765,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 1,
+   "q": "Hızlı ve Öfkeli 5'te Dominic ve ekibi hangi ülkede büyük bir soygun planlar?",
+   "a": [
+    "Brezilya",
+    "Norveç",
+    "Japonya",
+    "Mısır"
+   ],
+   "tf": false,
+   "oops": "Norveç'te soygun mu? Fiyortlarda kaçış zor olur!",
+   "src": "https://en.wikipedia.org/wiki/Fast_Five",
+   "k": 100766,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 1,
+   "q": "Hızlı ve Öfkeli 7'de Brian O'Conner'ı canlandıran oyuncu kimdir?",
+   "a": [
+    "Paul Walker",
+    "Vin Diesel",
+    "Dwayne Johnson",
+    "Jason Statham"
+   ],
+   "tf": false,
+   "oops": "Vin Diesel Dom'u oynar, Brian'ı değil!",
+   "src": "https://en.wikipedia.org/wiki/The_Fast_and_the_Furious:_Tokyo_Drift",
+   "k": 100767,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 1,
+   "q": "Hızlı ve Öfkeli 6'da ekibin peşine düştüğü kötü adam kimdir?",
+   "a": [
+    "Owen Shaw",
+    "Deckard Shaw",
+    "Cipher",
+    "Jakande"
+   ],
+   "tf": false,
+   "oops": "Deckard sonra gelir, bu filmde kardeşi Owen var!",
+   "src": "https://en.wikipedia.org/wiki/Fast_%26_Furious_6",
+   "k": 100768,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 1,
+   "q": "Hızlı ve Öfkeli 8'de Dom'un oğlunun adı nedir?",
+   "a": [
+    "Brian",
+    "Jakob",
+    "Vince",
+    "Han"
+   ],
+   "tf": false,
+   "oops": "Jakob Dom'un kardeşi, oğlu değil!",
+   "src": "https://en.wikipedia.org/wiki/The_Fate_of_the_Furious",
+   "k": 100769,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 1,
+   "q": "Hızlı ve Öfkeli: Tokyo Drift'te drift öğrenen ana karakter kimdir?",
+   "a": [
+    "Sean Boswell",
+    "Han Lue",
+    "Twinkie",
+    "DK"
+   ],
+   "tf": false,
+   "oops": "Han öğretmen, Sean öğrenci!",
+   "src": "https://en.wikipedia.org/wiki/The_Fast_and_the_Furious:_Tokyo_Drift",
+   "k": 100770,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 1,
+   "q": "Hızlı ve Öfkeli 2'de Brian'ın yanına verilen eski arkadaş kimdir?",
+   "a": [
+    "Roman Pearce",
+    "Tej Parker",
+    "Han Lue",
+    "Gisele Yashar"
+   ],
+   "tf": false,
+   "oops": "Tej sonradan katılır, bu filmde Roman var!",
+   "src": "https://en.wikipedia.org/wiki/2_Fast_2_Furious",
+   "k": 100771,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 1,
+   "q": "Hızlı ve Öfkeli 9'da Dom'un uzun süredir görmediği kardeşinin adı nedir?",
+   "a": [
+    "Jakob Toretto",
+    "Brian O'Conner",
+    "Vince",
+    "Leon"
+   ],
+   "tf": false,
+   "oops": "Brian kardeş değil, en yakın dost!",
+   "src": "https://en.wikipedia.org/wiki/F9_(film)",
+   "k": 100772,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 1,
+   "q": "Hızlı ve Öfkeli 10'da (Fast X) Dom'un karşısına çıkan yeni kötü adam kimdir?",
+   "a": [
+    "Dante Reyes",
+    "Cipher",
+    "Deckard Shaw",
+    "Owen Shaw"
+   ],
+   "tf": false,
+   "oops": "Cipher eski düşman, bu sefer Dante var!",
+   "src": "https://en.wikipedia.org/wiki/Fast_X",
+   "k": 100773,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 2,
+   "q": "İlk Hızlı ve Öfkeli filminde Brian'ın gizli görevi nedir?",
+   "a": [
+    "Kamyon soygunlarını araştırmak",
+    "Uyuşturucu çetesi çökertmek",
+    "Kaçak araba satıcılarını yakalamak",
+    "Sokak yarışlarını yasaklamak"
+   ],
+   "tf": false,
+   "oops": "Uyuşturucu başka filmde, burada kamyonlar var!",
+   "src": "https://en.wikipedia.org/wiki/The_Fast_and_the_Furious_(2001_film)",
+   "k": 100774,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 2,
+   "q": "Hızlı ve Öfkeli 8'de Cipher'ın Dom'u tehdit etmek için kullandığı kişi kimdir?",
+   "a": [
+    "Elena ve oğlu",
+    "Letty",
+    "Mia",
+    "Ramsey"
+   ],
+   "tf": false,
+   "oops": "Letty tehdit değil, Dom'un aşkı!",
+   "src": "https://en.wikipedia.org/wiki/The_Fate_of_the_Furious",
+   "k": 100775,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 2,
+   "q": "Hızlı ve Öfkeli 10'da Dante Reyes'in intikam sebebi nedir?",
+   "a": [
+    "Babasının ölümü",
+    "Kardeşinin hapsi",
+    "Annesinin kaybı",
+    "Oğlunun kaçırılması"
+   ],
+   "tf": false,
+   "oops": "Kardeşi yok, babası beşinci filmde öldü!",
+   "src": "https://en.wikipedia.org/wiki/Fast_X",
+   "k": 100776,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 2,
+   "q": "Hızlı ve Öfkeli 4'te Dom'un intikam peşinde olduğu kişi kimdir?",
+   "a": [
+    "Letty'nin ölümünden sorumlu kişi",
+    "Brian O'Conner",
+    "Mia Toretto",
+    "Han Lue"
+   ],
+   "tf": false,
+   "oops": "Brian dost, intikam başkasına!",
+   "src": "https://en.wikipedia.org/wiki/Fast_%26_Furious_(2009_film)",
+   "k": 100777,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 2,
+   "q": "Hızlı ve Öfkeli 7'de Brian'ın ailesiyle ilgili hangi önemli olay yaşanır?",
+   "a": [
+    "Mia ikinci çocuğunu bekler",
+    "Brian polis olur",
+    "Mia hastalanır",
+    "Brian evlenir"
+   ],
+   "tf": false,
+   "oops": "Polislik önceki filmlerde, burada bebek var!",
+   "src": "https://en.wikipedia.org/wiki/Furious_7",
+   "k": 100778,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 2,
+   "q": "Hızlı ve Öfkeli 9'da Han Lue'nun ölmediği nasıl ortaya çıkar?",
+   "a": [
+    "Gizli bir görevde olduğu",
+    "İkiz kardeşi olduğu",
+    "Klonlandığı",
+    "Rüya olduğu"
+   ],
+   "tf": false,
+   "oops": "Klon değil, gizli görev!",
+   "src": "https://collider.com/fast-9-how-is-han-alive-explained/",
+   "k": 100779,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 2,
+   "q": "Hızlı ve Öfkeli 2'de Roman'ın Brian'a karşı tutumu nasıldır?",
+   "a": [
+    "Başta güvensiz ve kızgın",
+    "Her zaman dostça",
+    "Korkak",
+    "Umursamaz"
+   ],
+   "tf": false,
+   "oops": "Dostça değil, başta kavga var!",
+   "src": "https://en.wikipedia.org/wiki/2_Fast_2_Furious",
+   "k": 100780,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 3,
+   "q": "Hızlı ve Öfkeli 10'da Dante'nin Dom'a tuzak kurduğu şehir hangisidir?",
+   "a": [
+    "Roma",
+    "Paris",
+    "Londra",
+    "Berlin"
+   ],
+   "tf": false,
+   "oops": "Paris değil, Roma!",
+   "src": "https://en.wikipedia.org/wiki/Fast_X",
+   "k": 100781,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 3,
+   "q": "Hızlı ve Öfkeli 8'de Dom'un kullandığı araba hangi modeldir?",
+   "a": [
+    "Dodge Charger",
+    "Chevrolet Corvette",
+    "Ford GT",
+    "Nissan GT-R"
+   ],
+   "tf": false,
+   "oops": "Corvette değil, Charger!",
+   "src": "https://screenrant.com/fast-furious-movies-dominic-toretto-cars-drive-model/",
+   "k": 100782,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 1,
+   "q": "Hızlı ve Öfkeli 7'de ekibin karşısındaki intikamcı kötü adam kimdir?",
+   "a": [
+    "Deckard Shaw",
+    "Owen Shaw",
+    "Cipher",
+    "Dante Reyes"
+   ],
+   "tf": false,
+   "oops": "Owen altıncı filmde, bu filmde abisi Deckard var!",
+   "src": "https://en.wikipedia.org/wiki/Furious_7",
+   "k": 100783,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 1,
+   "q": "Hızlı ve Öfkeli 4'te Brian artık hangi kurumda çalışmaktadır?",
+   "a": [
+    "FBI",
+    "CIA",
+    "Interpol",
+    "Ordu"
+   ],
+   "tf": false,
+   "oops": "CIA sonraki filmlerde, burada FBI var!",
+   "src": "https://en.wikipedia.org/wiki/Fast_%26_Furious_(2009_film)",
+   "k": 100784,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 2,
+   "q": "Hızlı ve Öfkeli: Tokyo Drift'te Han Lue'nun kullandığı araba hangi modeldir?",
+   "a": [
+    "Mazda RX-7",
+    "Nissan Skyline",
+    "Toyota Supra",
+    "Honda Civic"
+   ],
+   "tf": false,
+   "oops": "Yanlış! Han'ın drift kralı arabası Mazda değil, başka bir efsane.",
+   "src": "https://fastandfurious.fandom.com/wiki/1997_Mazda_RX-7",
+   "k": 100785,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 2,
+   "q": "Hızlı ve Öfkeli 4'te Dom ve Brian'ın ortak düşmanı kimdir?",
+   "a": [
+    "Arturo Braga",
+    "Carter Verone",
+    "Owen Shaw",
+    "Deckard Shaw"
+   ],
+   "tf": false,
+   "oops": "Yanlış! O isim, Dom'un intikam listesinin başında değil.",
+   "src": "https://fastandfurious.fandom.com/wiki/Arturo_Braga",
+   "k": 100786,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 3,
+   "q": "Hızlı ve Öfkeli 6'da Letty Ortiz'in hafızası ne durumdadır?",
+   "a": [
+    "Kaybolmuştur, geçmişini hatırlamaz",
+    "Tamamen yerindedir",
+    "Sadece Dom'u hatırlar",
+    "Sadece Brian'ı hatırlar"
+   ],
+   "tf": false,
+   "oops": "Yanlış! Letty, geçmişini hatırlamakta zorlanır.",
+   "src": "https://en.wikipedia.org/wiki/Fast_%26_Furious_6",
+   "k": 100787,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 3,
+   "q": "Hızlı ve Öfkeli: Tokyo Drift'te Sean Boswell'in drift öğretmeni kimdir?",
+   "a": [
+    "Han Lue",
+    "DK",
+    "Takashi",
+    "Twinkie"
+   ],
+   "tf": false,
+   "oops": "Yanlış! Sean'a drift öğreten kişi, serinin sevilen karakterlerinden biri.",
+   "src": "https://thedailyautomotive.com/what-kind-of-car-did-han-drive-in-tokyo-drift/",
+   "k": 100788,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 1,
+   "q": "Hızlı ve Öfkeli 6'da ekibin peşine düştüğü kötü adam Owen Shaw'ın mesleği nedir?",
+   "a": [
+    "Eski bir asker ve suç örgütü lideri",
+    "Bir polis dedektifi",
+    "Bir yarış pilotu",
+    "Bir araba hırsızı"
+   ],
+   "tf": false,
+   "oops": "Asker değil, sadece kötü kalpli bir iş adamı!",
+   "src": "https://en.wikipedia.org/wiki/Fast_&_Furious_6",
+   "k": 100789,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 1,
+   "q": "İlk Hızlı ve Öfkeli filminde Dominic Toretto'nun restoranında çalışan ve Brian'ın yakınlaştığı kız kimdir?",
+   "a": [
+    "Mia Toretto",
+    "Letty Ortiz",
+    "Gisele Yashar",
+    "Monica Fuentes"
+   ],
+   "tf": false,
+   "oops": "Yanlış kişiye gönül verdin, ama en azından sandviç bedava!",
+   "src": "https://en.wikipedia.org/wiki/The_Fast_and_the_Furious_(2001_film)",
+   "k": 100790,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 1,
+   "q": "Hızlı ve Öfkeli 5'te ekibin soygun için Rio de Janeiro'ya çağırdığı eski dostlardan biri kimdir?",
+   "a": [
+    "Roman Pearce",
+    "Owen Shaw",
+    "Deckard Shaw",
+    "Cipher"
+   ],
+   "tf": false,
+   "oops": "Bu isim daha çok kötü adam listesinde parlıyor.",
+   "src": "https://en.wikipedia.org/wiki/Fast_Five",
+   "k": 100791,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 3,
+   "q": "Hızlı ve Öfkeli 10'da (Fast X) Dante Reyes'in intikam almak için hedef aldığı aile üyesi kimdir?",
+   "a": [
+    "Dom'un oğlu Brian",
+    "Mia Toretto",
+    "Letty Ortiz",
+    "Jakob Toretto"
+   ],
+   "tf": false,
+   "oops": "Küçük Brian'ın bu kadar düşmanı olacağını kimse tahmin etmezdi.",
+   "src": "https://www.slashfilm.com/1289423/fast-x-ending-explained/",
+   "k": 100792,
+   "added": "2026-12-14"
+  }
+ ],
+ "updated": "2026-12-14"
+}

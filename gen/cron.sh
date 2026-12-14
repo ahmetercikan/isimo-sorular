@@ -1,5 +1,5 @@
 #!/bin/sh
-# Sunucuda her gün cron çalıştırır:  gen/cron.sh daily      (ilk büyütme: gen/cron.sh fill <evren> <sayı>)
+# Sunucuda systemd her gece çalıştırır:  gen/cron.sh daily  (= tick: yalnız config everyDays günde bir üretir; elle: fill <evren> <sayı>, newfilm)
 # Gerekenler (bir kez kurulur, bkz. README): ~/.isimo-sorular.env (CLAUDE_CODE_OAUTH_TOKEN=…, chmod 600),
 # ~/.ssh/isimo_sorular (bu depoya yazma izinli deploy anahtarı), docker.
 set -u
@@ -17,7 +17,7 @@ LOG="$HOME/isimo-sorular.log"
   docker run --rm --env-file "$HOME/.isimo-sorular.env" -v "$PWD:/w" --user "$(id -u):$(id -g)" \
     --memory 1g --cpus 1 isimo-sorular node gen/run.mjs "$@"
   echo "çıkış $?"
-  git add v1
+  git add v1 known
   if ! git diff --cached --quiet; then
     git -c user.name=isimo-sorular -c user.email=isimo-sorular@users.noreply.github.com commit -qm "Sorular $(date -u +%F) $*"
     for try in 1 2 3; do

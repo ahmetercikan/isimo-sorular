@@ -1,0 +1,66 @@
+{
+ "universes": [
+  {
+   "id": "hizliveofkeli",
+   "title": "Hızlı ve Öfkeli",
+   "ask": "Sen ne kadar Hızlı ve Öfkeli'sin?",
+   "scope": "Hızlı ve Öfkeli serisinin ana filmleri (2001–2023)",
+   "category": "Yabancı Filmler",
+   "tiers": [
+    {
+     "name": "Garaj Çırağı",
+     "line": "Önce yağ çubuğunu kontrol et, yarış sonra gelsin."
+    },
+    {
+     "name": "Sokak Yarışçısı",
+     "line": "Işıklar sönünce gaza basmayı biliyorsun; virajda da yavaşla."
+    },
+    {
+     "name": "Aile Üyesi",
+     "line": "Aile her şeydir, ama önce kimin arabaya bineceğine karar ver."
+    },
+    {
+     "name": "Nitro Ustası",
+     "line": "Nitro düğmesine basınca sokak senin pistin oluyor."
+    },
+    {
+     "name": "Efsane Sürücü",
+     "line": "Vites değiştirirken bile aile toplantısı yapıyorsun."
+    },
+    {
+     "name": "Aile Reisi",
+     "line": "Araba, aile ve barbekü: üçü de aynı ciddiyetle yönetilir."
+    }
+   ],
+   "ready": false,
+   "created": "2026-12-14",
+   "count": 28
+  }
+ ],
+ "counts": {
+  "titanik": 40,
+  "harrypotter": 50,
+  "yuzuklerinefendisi": 50,
+  "alacakaranlik": 40,
+  "yildizsavaslari": 40,
+  "yenilmezler": 40,
+  "matrix": 40,
+  "karayipkorsanlari": 40,
+  "hababam": 31,
+  "gora": 15,
+  "eskiya": 25,
+  "aslankral": 40,
+  "karlarulkesi": 40,
+  "oyuncakhikayesi": 40,
+  "tersyuz": 40,
+  "shrek": 40,
+  "nemo": 40,
+  "buzdevri": 40,
+  "sonic": 20,
+  "bluey": 20,
+  "leylailemecnun": 14,
+  "ezel": 20,
+  "hizliveofkeli": 28
+ },
+ "updated": "2026-12-14T11:58:36.112Z"
+}

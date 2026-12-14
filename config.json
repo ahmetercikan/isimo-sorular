@@ -1,11 +1,107 @@
 {
- "perDay": 10,
+ "provider": "evren",
+ "evren": {
+  "writers": [
+   "deepseek-v4.1-flash",
+   "glm-5.3"
+  ],
+  "checkers": [
+   "gemma-4-31b",
+   "qwen3.8-flash-next"
+  ]
+ },
+ "everyDays": 3,
+ "perRun": 10,
+ "minToShow": 30,
+ "weakBelow": 4,
+ "maxPerUniverse": 400,
  "writerModel": "claude-sonnet-5-5",
  "verifierModel": "claude-opus-5-5",
  "targets": [
-  "harrypotter", "yuzuklerinefendisi", "alacakaranlik", "yildizsavaslari", "yenilmezler", "matrix", "karayipkorsanlari", "titanik",
-  "hababam", "gora", "eskiya",
-  "aslankral", "karlarulkesi", "oyuncakhikayesi", "tersyuz", "shrek", "nemo", "buzdevri", "sonic", "bluey",
-  "leylailemecnun", "ezel"
- ]
+  "harrypotter",
+  "yuzuklerinefendisi",
+  "alacakaranlik",
+  "yildizsavaslari",
+  "yenilmezler",
+  "matrix",
+  "karayipkorsanlari",
+  "titanik",
+  "hababam",
+  "gora",
+  "eskiya",
+  "aslankral",
+  "karlarulkesi",
+  "oyuncakhikayesi",
+  "tersyuz",
+  "shrek",
+  "nemo",
+  "buzdevri",
+  "sonic",
+  "bluey",
+  "leylailemecnun",
+  "ezel"
+ ],
+ "nextFilms": [
+  {
+   "id": "hizliveofkeli",
+   "title": "Hızlı ve Öfkeli",
+   "scope": "Hızlı ve Öfkeli serisinin ana filmleri (2001–2023)",
+   "category": "Yabancı Filmler"
+  },
+  {
+   "id": "jurassicpark",
+   "title": "Jurassic Park",
+   "scope": "Jurassic Park üçlemesi (1993–2001) ve Jurassic World üçlemesi (2015–2022)",
+   "category": "Yabancı Filmler"
+  },
+  {
+   "id": "vizontele",
+   "title": "Vizontele",
+   "scope": "Vizontele (2001) ve Vizontele Tuuba (2004)",
+   "category": "Yerli Filmler"
+  },
+  {
+   "id": "minyonlar",
+   "title": "Çılgın Hırsız ve Minyonlar",
+   "scope": "Çılgın Hırsız 1–4 (2010–2024) ve Minyonlar filmleri (2015, 2022)",
+   "category": "Çocuklar İçin"
+  },
+  {
+   "id": "orumcekadam",
+   "title": "Örümcek Adam",
+   "scope": "Tom Holland'lı üç MCU Örümcek Adam filmi (2017–2021)",
+   "category": "Yabancı Filmler"
+  },
+  {
+   "id": "arog",
+   "title": "A.R.O.G",
+   "scope": "A.R.O.G (2008, Cem Yılmaz)",
+   "category": "Yerli Filmler"
+  },
+  {
+   "id": "kungfupanda",
+   "title": "Kung Fu Panda",
+   "scope": "Kung Fu Panda 1–4 (2008–2024)",
+   "category": "Çocuklar İçin"
+  },
+  {
+   "id": "avrupayakasi",
+   "title": "Avrupa Yakası",
+   "scope": "Avrupa Yakası dizisi (2004–2009), altı sezon",
+   "category": "Diziler"
+  },
+  {
+   "id": "batman",
+   "title": "Kara Şövalye Üçlemesi",
+   "scope": "Christopher Nolan'ın Batman üçlemesi (2005–2012)",
+   "category": "Yabancı Filmler"
+  },
+  {
+   "id": "arabalar",
+   "title": "Arabalar",
+   "scope": "Arabalar 1–3 (2006–2017)",
+   "category": "Çocuklar İçin"
+  }
+ ],
+ "finalCheck": "claude"
 }
