@@ -600,7 +600,157 @@
    "src": "https://pjhobbitfilms.fandom.com/wiki/Tom,_Bert,_and_William",
    "k": 100546,
    "added": "2026-11-22"
+  },
+  {
+   "d": 1,
+   "q": "Aragorn hangi ırktandır?",
+   "a": [
+    "İnsan",
+    "Elf",
+    "Cüce",
+    "Hobbit"
+   ],
+   "tf": false,
+   "oops": "Sivri kulaklı sandıysan Legolas'a fazla bakmışsın!",
+   "src": "https://en.wikipedia.org/wiki/Aragorn",
+   "k": 100755,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 1,
+   "q": "Gandalf, Yüzük Kardeşliği filminin başında hangi renk giysiler giyer?",
+   "a": [
+    "Gri",
+    "Beyaz",
+    "Kırmızı",
+    "Yeşil"
+   ],
+   "tf": false,
+   "oops": "Renk körlüğü değil, Gandalf'ın gardırobu bu kadar basit.",
+   "src": "https://www.cbr.com/lord-of-the-rings-grey-white-gandalf-different/",
+   "k": 100756,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 1,
+   "q": "Yüzük Hüküm Dağı'nda yok olunca Sauron'un kulesine ne olur?",
+   "a": [
+    "Çöker",
+    "Taşa dönüşür",
+    "Havaya uçar",
+    "Denize batar"
+   ],
+   "tf": false,
+   "oops": "Kule de Sauron kadar şanssız çıktı, sen de bu soruda!",
+   "src": "https://lotr.fandom.com/wiki/Downfall_of_Barad-d%C3%BBr",
+   "k": 100757,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 2,
+   "q": "Frodo ile Sam'i Gollum, Kara Kapı yolunda hangi bataklıktan geçirir?",
+   "a": [
+    "Ölü Bataklıklar",
+    "Zehirli Bataklıklar",
+    "Sisli Bataklıklar",
+    "Gri Bataklıklar"
+   ],
+   "tf": false,
+   "oops": "Bataklığa düştün ama içinden cesetler bile seni tutmadı.",
+   "src": "https://en.wikipedia.org/wiki/The_Two_Towers",
+   "k": 100758,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 2,
+   "q": "Éowyn, Pelennor Çayırları'ndaki savaşa hangi kılıkta katılır?",
+   "a": [
+    "Erkek asker kılığında",
+    "Hizmetçi kılığında",
+    "Ork kılığında",
+    "Elf okçusu kılığında"
+   ],
+   "tf": false,
+   "oops": "Éowyn'i görmedin, çünkü o da kılığını iyi yapmış!",
+   "src": "https://en.wikipedia.org/wiki/%C3%89owyn",
+   "k": 100759,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 2,
+   "q": "Moria kapısının önündeki gölde Frodo'yu bacağından yakalayan yaratık nedir?",
+   "a": [
+    "Dokunaçlı su canavarı",
+    "Dev bir yılan",
+    "Dev bir kurbağa",
+    "Kanatlı bir ejderha"
+   ],
+   "tf": false,
+   "oops": "Göle çok yaklaştın, dokunaçlar seni de yakaladı!",
+   "src": "https://lotr.fandom.com/wiki/Watcher_in_the_Water",
+   "k": 100760,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 2,
+   "q": "Beklenmedik Yolculuk'ta cücelerin Sisli Dağlar'da fırtınada yakalandığı, birbirine kaya fırlatan devler hangileridir?",
+   "a": [
+    "Taş devler",
+    "Buz devleri",
+    "Ağaç devler",
+    "Ateş devleri"
+   ],
+   "tf": false,
+   "oops": "Cevabın kayanın altında kaldı, kafana bir şey düşmesin!",
+   "src": "https://en.wikipedia.org/wiki/The_Hobbit:_An_Unexpected_Journey",
+   "k": 100761,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 3,
+   "q": "Kralın Dönüşü'nde orklar, Frodo'yu Shelob'dan sonra hangi kuleye götürür?",
+   "a": [
+    "Cirith Ungol",
+    "Orthanc",
+    "Minas Morgul",
+    "Barad-dûr"
+   ],
+   "tf": false,
+   "oops": "Frodo da seninle birlikte yanlış kuleye götürüldü!",
+   "src": "https://middle-earth-film-saga.fandom.com/wiki/The_Hobbit:_The_Battle_of_the_Five_Armies/Synopsis",
+   "k": 100762,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 3,
+   "q": "Beş Ordunun Savaşı'nda Bilbo, Arkentaşı'nı kime verir?",
+   "a": [
+    "Bard ve Thranduil'e",
+    "Dáin ve Gandalf'a",
+    "Beorn ve Gandalf'a",
+    "Thorin ve Balin'e"
+   ],
+   "tf": false,
+   "oops": "Arkentaşı'nı yanlış kişiye verdin, Thorin bile öfkelenir!",
+   "src": "https://en.wikipedia.org/wiki/The_Hobbit:_The_Battle_of_the_Five_Armies",
+   "k": 100763,
+   "added": "2026-12-14"
+  },
+  {
+   "d": 3,
+   "q": "Aragorn'un babasının adı nedir?",
+   "a": [
+    "Arathorn",
+    "Isildur",
+    "Elendil",
+    "Théoden"
+   ],
+   "tf": false,
+   "oops": "Babalar günü yaklaşırken Aragorn'unkini unutma!",
+   "src": "https://middleearth-film-saga.fandom.com/wiki/Aragorn",
+   "k": 100764,
+   "added": "2026-12-14"
   }
  ],
- "updated": "2026-11-22"
+ "updated": "2026-12-14"
 }

@@ -1,9 +1,9 @@
 {
- "nextKey": 100755,
+ "nextKey": 100765,
  "counts": {
   "titanik": 40,
   "harrypotter": 50,
-  "yuzuklerinefendisi": 40,
+  "yuzuklerinefendisi": 50,
   "alacakaranlik": 40,
   "yildizsavaslari": 40,
   "yenilmezler": 40,
@@ -27,7 +27,7 @@
  "lastAt": {
   "titanik": "2026-11-28",
   "harrypotter": "2026-12-13",
-  "yuzuklerinefendisi": "2026-11-22",
+  "yuzuklerinefendisi": "2026-12-14",
   "alacakaranlik": "2026-11-23",
   "yildizsavaslari": "2026-11-24",
   "yenilmezler": "2026-11-25",
@@ -49,6 +49,13 @@
   "ezel": "2026-12-12"
  },
  "history": [
+  {
+   "at": "2026-12-14T01:24:05.991Z",
+   "id": "yuzuklerinefendisi",
+   "added": 10,
+   "rejected": 2,
+   "ok": true
+  },
   {
    "at": "2026-12-13T01:17:04.948Z",
    "id": "harrypotter",
@@ -400,13 +407,13 @@
    "ok": true
   }
  ],
- "updated": "2026-12-13T01:18:49.328Z",
+ "updated": "2026-12-14T01:26:38.779Z",
  "last": {
-  "at": "2026-12-13T01:17:04.948Z",
-  "id": "harrypotter",
+  "at": "2026-12-14T01:24:05.991Z",
+  "id": "yuzuklerinefendisi",
   "added": 10,
-  "rejected": 1,
+  "rejected": 2,
   "ok": true
  },
- "lastDaily": "2026-12-13"
+ "lastDaily": "2026-12-14"
 }
