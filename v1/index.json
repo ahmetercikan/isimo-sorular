@@ -1,5 +1,5 @@
 {
- "nextKey": 100793,
+ "nextKey": 100802,
  "counts": {
   "titanik": 40,
   "harrypotter": 50,
@@ -23,7 +23,7 @@
   "bluey": 20,
   "leylailemecnun": 14,
   "ezel": 20,
-  "hizliveofkeli": 28
+  "hizliveofkeli": 37
  },
  "lastAt": {
   "titanik": "2026-11-28",
@@ -48,9 +48,17 @@
   "bluey": "2026-12-10",
   "leylailemecnun": "2026-12-11",
   "ezel": "2026-12-12",
-  "hizliveofkeli": "2026-12-14"
+  "hizliveofkeli": "2026-12-17"
  },
  "history": [
+  {
+   "at": "2026-12-17T01:16:28.207Z",
+   "id": "hizliveofkeli",
+   "added": 9,
+   "rejected": 45,
+   "ok": true,
+   "by": "evren"
+  },
   {
    "at": "2026-12-14T11:58:36.112Z",
    "id": "hizliveofkeli",
@@ -417,16 +425,18 @@
    "ok": true
   }
  ],
- "updated": "2026-12-14T11:58:36.112Z",
+ "updated": "2026-12-17T01:28:07.446Z",
  "last": {
-  "at": "2026-12-14T11:58:36.112Z",
+  "at": "2026-12-17T01:16:28.207Z",
   "id": "hizliveofkeli",
-  "added": 28,
-  "rejected": 68,
+  "added": 9,
+  "rejected": 45,
   "ok": true,
-  "newFilm": "hizliveofkeli"
+  "by": "evren"
  },
- "lastDaily": "2026-12-14",
- "weak": {},
+ "lastDaily": "2026-12-17",
+ "weak": {
+  "hizliveofkeli": 0
+ },
  "done": {}
 }

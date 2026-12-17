@@ -32,9 +32,9 @@
      "line": "Araba, aile ve barbekü: üçü de aynı ciddiyetle yönetilir."
     }
    ],
-   "ready": false,
+   "ready": true,
    "created": "2026-12-14",
-   "count": 28
+   "count": 37
   }
  ],
  "counts": {
@@ -60,7 +60,7 @@
   "bluey": 20,
   "leylailemecnun": 14,
   "ezel": 20,
-  "hizliveofkeli": 28
+  "hizliveofkeli": 37
  },
- "updated": "2026-12-14T11:58:36.112Z"
+ "updated": "2026-12-17T01:28:07.446Z"
 }

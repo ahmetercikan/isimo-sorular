@@ -420,7 +420,142 @@
    "src": "https://www.slashfilm.com/1289423/fast-x-ending-explained/",
    "k": 100792,
    "added": "2026-12-14"
+  },
+  {
+   "d": 1,
+   "q": "Hızlı ve Öfkeli 6'da ekibin peşine düştüğü Owen Shaw'ın kardeşi ve sonradan ekibe katılan kişi kimdir?",
+   "a": [
+    "Deckard Shaw",
+    "Luke Hobbs",
+    "Roman Pearce",
+    "Tej Parker"
+   ],
+   "tf": false,
+   "oops": "Shaw kardeşler karıştırılıyor, dikkat!",
+   "src": "https://en.wikipedia.org/wiki/Fast_%26_Furious_6",
+   "k": 100793,
+   "added": "2026-12-17"
+  },
+  {
+   "d": 2,
+   "q": "Hızlı ve Öfkeli 7'de ekibin karşısındaki Deckard Shaw'ın mesleği nedir?",
+   "a": [
+    "Eski bir özel kuvvet askeri",
+    "Bir yarış pilotu",
+    "Bir mafya babası",
+    "Bir hacker"
+   ],
+   "tf": false,
+   "oops": "Shaw'ın geçmişi filmde ipuçlarıyla veriliyor.",
+   "src": "https://villains.fandom.com/wiki/Deckard_Shaw",
+   "k": 100794,
+   "added": "2026-12-17"
+  },
+  {
+   "d": 2,
+   "q": "Hızlı ve Öfkeli 8'de Dom'un Cipher'ın emriyle çaldığı nükleer kod hangi ülkenin elindedir?",
+   "a": [
+    "Rusya",
+    "Çin",
+    "ABD",
+    "Kuzey Kore"
+   ],
+   "tf": false,
+   "oops": "Kodun sahibi ülke filmde net söyleniyor.",
+   "src": "https://en.wikipedia.org/wiki/The_Fate_of_the_Furious",
+   "k": 100795,
+   "added": "2026-12-17"
+  },
+  {
+   "d": 1,
+   "q": "Hızlı ve Öfkeli 5'te Dominic Toretto'yu canlandıran oyuncu kimdir?",
+   "a": [
+    "Vin Diesel",
+    "Paul Walker",
+    "Dwayne Johnson",
+    "Tyrese Gibson"
+   ],
+   "tf": false,
+   "oops": "Dom'u yıllardır Vin Diesel oynuyor, karıştırdın galiba.",
+   "src": "https://en.wikipedia.org/wiki/Fast_Five",
+   "k": 100796,
+   "added": "2026-12-17"
+  },
+  {
+   "d": 2,
+   "q": "Hızlı ve Öfkeli 2'de Brian ve Roman'ın çalıştığı gizli görevde hangi suçlu hedeftir?",
+   "a": [
+    "Carter Verone",
+    "Arturo Braga",
+    "Owen Shaw",
+    "Hernan Reyes"
+   ],
+   "tf": false,
+   "oops": "Miami'deki hedef Carter Verone'du, Braga değil.",
+   "src": "https://en.wikipedia.org/wiki/2_Fast_2_Furious",
+   "k": 100797,
+   "added": "2026-12-17"
+  },
+  {
+   "d": 3,
+   "q": "Hızlı ve Öfkeli 3: Tokyo Drift'te Sean'ın babasının mesleği nedir?",
+   "a": [
+    "Asker",
+    "Polis",
+    "Öğretmen",
+    "Tamirci"
+   ],
+   "tf": false,
+   "oops": "Babası askerdi, bu yüzden Sean Tokyo'ya gönderildi.",
+   "src": "https://en.wikipedia.org/wiki/The_Fast_and_the_Furious:_Tokyo_Drift",
+   "k": 100798,
+   "added": "2026-12-17"
+  },
+  {
+   "d": 1,
+   "q": "Hızlı ve Öfkeli 5'te ekibin Rio'daki soygun planında hedef alınan zengin iş adamı kimdir?",
+   "a": [
+    "Hernan Reyes",
+    "Carter Verone",
+    "Arturo Braga",
+    "Owen Shaw"
+   ],
+   "tf": false,
+   "oops": "O iş adamı başka bir filmde aranıyordu, Rio'nun patronu bu değil!",
+   "src": "https://en.wikipedia.org/wiki/Hernan_Reyes",
+   "k": 100799,
+   "added": "2026-12-17"
+  },
+  {
+   "d": 2,
+   "q": "Hızlı ve Öfkeli 10'da (Fast X) Dante Reyes'in babası kimdir?",
+   "a": [
+    "Hernan Reyes",
+    "Arturo Braga",
+    "Carter Verone",
+    "Owen Shaw"
+   ],
+   "tf": false,
+   "oops": "Baba başka bir filmde soyulmuştu, bu isim değil!",
+   "src": "https://en.wikipedia.org/wiki/Fast_X",
+   "k": 100800,
+   "added": "2026-12-17"
+  },
+  {
+   "d": 2,
+   "q": "Hızlı ve Öfkeli 7'de Deckard Shaw'ın ekibin peşine düşmesinin asıl sebebi nedir?",
+   "a": [
+    "Kardeşi Owen'ın yaralanmasının intikamını almak",
+    "Dom'un eski sevgilisi Letty'yi kaçırmak",
+    "Cipher'ın emriyle nükleer kod çalmak",
+    "Hobbs'un ailesini tehdit etmek"
+   ],
+   "tf": false,
+   "oops": "Deckard'ın derdi kardeşi Owen'dı; başka bir hedef peşinde değildi.",
+   "src": "https://en.wikipedia.org/wiki/Furious_7",
+   "k": 100801,
+   "added": "2026-12-17"
   }
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-17"
 }
