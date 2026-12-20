@@ -1,10 +1,10 @@
 {
- "nextKey": 100802,
+ "nextKey": 100807,
  "counts": {
   "titanik": 40,
   "harrypotter": 50,
   "yuzuklerinefendisi": 50,
-  "alacakaranlik": 40,
+  "alacakaranlik": 45,
   "yildizsavaslari": 40,
   "yenilmezler": 40,
   "matrix": 40,
@@ -29,7 +29,7 @@
   "titanik": "2026-11-28",
   "harrypotter": "2026-12-13",
   "yuzuklerinefendisi": "2026-12-14",
-  "alacakaranlik": "2026-11-23",
+  "alacakaranlik": "2026-12-20",
   "yildizsavaslari": "2026-11-24",
   "yenilmezler": "2026-11-25",
   "matrix": "2026-11-26",
@@ -51,6 +51,14 @@
   "hizliveofkeli": "2026-12-17"
  },
  "history": [
+  {
+   "at": "2026-12-20T01:23:25.736Z",
+   "id": "alacakaranlik",
+   "added": 5,
+   "rejected": 41,
+   "ok": true,
+   "by": "evren"
+  },
   {
    "at": "2026-12-17T01:16:28.207Z",
    "id": "hizliveofkeli",
@@ -425,18 +433,19 @@
    "ok": true
   }
  ],
- "updated": "2026-12-17T01:28:07.446Z",
+ "updated": "2026-12-20T01:29:15.039Z",
  "last": {
-  "at": "2026-12-17T01:16:28.207Z",
-  "id": "hizliveofkeli",
-  "added": 9,
-  "rejected": 45,
+  "at": "2026-12-20T01:23:25.736Z",
+  "id": "alacakaranlik",
+  "added": 5,
+  "rejected": 41,
   "ok": true,
   "by": "evren"
  },
- "lastDaily": "2026-12-17",
+ "lastDaily": "2026-12-20",
  "weak": {
-  "hizliveofkeli": 0
+  "hizliveofkeli": 0,
+  "alacakaranlik": 0
  },
  "done": {}
 }

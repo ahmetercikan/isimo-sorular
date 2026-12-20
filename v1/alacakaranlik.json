@@ -600,7 +600,82 @@
    "src": "https://en.wikipedia.org/wiki/The_Twilight_Saga:_New_Moon_(soundtrack)",
    "k": 100556,
    "added": "2026-11-23"
+  },
+  {
+   "d": 2,
+   "q": "Şafak Vakti Kısım 1'de Bella hamile kaldıktan sonra Cullenların evinde onu muayene eden kimdir?",
+   "a": [
+    "Carlisle Cullen",
+    "Edward Cullen",
+    "Rosalie Hale",
+    "Alice Cullen"
+   ],
+   "tf": false,
+   "oops": "Muayeneyi doktor Carlisle yapar; Edward'ın tıp bilgisi bu iş için yetmez.",
+   "src": "https://movies.fandom.com/wiki/The_Twilight_Saga:_Breaking_Dawn_%E2%80%93_Part_1/Transcript",
+   "k": 100802,
+   "added": "2026-12-20"
+  },
+  {
+   "d": 1,
+   "q": "Alacakaranlık'ta Bella'nın biyoloji dersinde Edward'la ilk kez yan yana oturmasına ne sebep olur?",
+   "a": [
+    "Sınıfta boş yer kalmaması",
+    "Öğretmenin onları eşleştirmesi",
+    "Mike'ın yerini değiştirmesi",
+    "Jessica'nın ona yer vermesi"
+   ],
+   "tf": false,
+   "oops": "Boş yer kalmadı, kader onları yan yana getirdi.",
+   "src": "https://imsdb.com/scripts/Twilight.html",
+   "k": 100803,
+   "added": "2026-12-20"
+  },
+  {
+   "d": 1,
+   "q": "Şafak Vakti Kısım 1'de Bella ile Edward'ın düğünü nerede yapılır?",
+   "a": [
+    "Cullenların evinin bahçesinde",
+    "Forks Lisesi'nin bahçesinde",
+    "Sahilde bir kilisede",
+    "Charlie'nin evinin önünde"
+   ],
+   "tf": false,
+   "oops": "Cullenların bahçesi düğün için biçilmiş kaftandı.",
+   "src": "https://twilightgirlportland.com/breaking-dawn-movie-location-cullen-house-squamish/",
+   "k": 100804,
+   "added": "2026-12-20"
+  },
+  {
+   "d": 2,
+   "q": "Alacakaranlık'ta Edward, Bella'ya neden kendisinden uzak durmasını söyler?",
+   "a": [
+    "Onu öldürebileceğinden korktuğu için",
+    "Ailesi onaylamayacağı için",
+    "Başka birini sevdiği için",
+    "Kasabadan ayrılacağı için"
+   ],
+   "tf": false,
+   "oops": "Edward'ın tek derdi Bella'yı korumaktı, başka biri değil.",
+   "src": "https://en.wikiquote.org/wiki/Twilight_(2008_film)",
+   "k": 100805,
+   "added": "2026-12-20"
+  },
+  {
+   "d": 2,
+   "q": "Yeni Ay'da Bella, Edward'ın kendisini terk etmesinin ardından hangi etkinlikte onu hayal etmeye başlar?",
+   "a": [
+    "Tehlikeli işler yaparken",
+    "Uyurken",
+    "Ders çalışırken",
+    "Jacob'la vakit geçirirken"
+   ],
+   "tf": false,
+   "oops": "Bella'nın aklına Edward sadece tehlike anlarında geliyordu.",
+   "src": "https://collider.com/twilight-new-moon-book-movie-differences/",
+   "k": 100806,
+   "added": "2026-12-20"
   }
  ],
- "updated": "2026-11-23"
+ "updated": "2026-12-20"
 }
