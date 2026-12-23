@@ -598,7 +598,37 @@
    "src": "https://en.wikipedia.org/wiki/Qi%27ra",
    "k": 100566,
    "added": "2026-11-24"
+  },
+  {
+   "d": 1,
+   "q": "Rogue One'da Ölüm Yıldızı planlarını çalmak için harekete geçen ekibin lideri kimdir?",
+   "a": [
+    "Jyn Erso",
+    "Leia Organa",
+    "Padmé Amidala",
+    "Rey"
+   ],
+   "tf": false,
+   "oops": "Bu isim planları çalamaz, ancak mesaj kaydedebilir!",
+   "src": "https://starwars.fandom.com/wiki/Jyn_Erso",
+   "k": 100807,
+   "added": "2026-12-23"
+  },
+  {
+   "d": 1,
+   "q": "Klonların Saldırısı'nda Anakin'in annesi Shmi'yi kaçıran halk hangisidir?",
+   "a": [
+    "Tusken'lar",
+    "Jawalar",
+    "Ewoklar",
+    "Gunganlar"
+   ],
+   "tf": false,
+   "oops": "Onlar Tatooine'in çöl yerlileri değil.",
+   "src": "https://starwars.fandom.com/wiki/Shmi_Skywalker_Lars",
+   "k": 100808,
+   "added": "2026-12-23"
   }
  ],
- "updated": "2026-11-24"
+ "updated": "2026-12-23"
 }
