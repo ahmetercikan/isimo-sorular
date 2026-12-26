@@ -600,7 +600,67 @@
    "src": "https://www.themoviedb.org/movie/299536-avengers-infinity-war/cast",
    "k": 100576,
    "added": "2026-11-25"
+  },
+  {
+   "d": 1,
+   "q": "Sonsuzluk Savaşı'nda Thanos'un kızı olan yeşil tenli savaşçı kimdir?",
+   "a": [
+    "Gamora",
+    "Nebula",
+    "Mantis",
+    "Valkyrie"
+   ],
+   "tf": false,
+   "oops": "Nebula da Thanos'un kızı ama o mavi tenli!",
+   "src": "https://en.wikipedia.org/wiki/Gamora_(Marvel_Cinematic_Universe)",
+   "k": 100809,
+   "added": "2026-12-26"
+  },
+  {
+   "d": 1,
+   "q": "Son Oyun'da Thanos'un ordusuna karşı savaşan, bir ağaçtan yapılmış konuşan varlık kimdir?",
+   "a": [
+    "Groot",
+    "Rocket",
+    "Drax",
+    "Mantis"
+   ],
+   "tf": false,
+   "oops": "Rocket rakundur, ağaç değil!",
+   "src": "https://en.wikipedia.org/wiki/Groot_(Marvel_Cinematic_Universe)",
+   "k": 100810,
+   "added": "2026-12-26"
+  },
+  {
+   "d": 2,
+   "q": "Son Oyun'da kahramanlar, geçmişe gitmek için hangi bilim insanının geliştirdiği parçacıkları kullanır?",
+   "a": [
+    "Hank Pym",
+    "Howard Stark",
+    "Bruce Banner",
+    "Erik Selvig"
+   ],
+   "tf": false,
+   "oops": "Howard Stark parçacıkları değil, ark reaktörünü geliştirdi!",
+   "src": "https://www.syfy.com/syfy-wire/iron-man-and-captain-americas-historic-mission-in-avengers-endgame-explained",
+   "k": 100811,
+   "added": "2026-12-26"
+  },
+  {
+   "d": 1,
+   "q": "Son Oyun'da Tony Stark, Thanos'un elinden taşları almak için zırhının hangi bölümünü kullanır?",
+   "a": [
+    "Eldiven",
+    "Göğüs plakası",
+    "Omuz zırhı",
+    "Bot"
+   ],
+   "tf": false,
+   "oops": "Taşları eldivene aktarmak için zırhın nanoteknolojisi devreye girer!",
+   "src": "https://www.cinemablend.com/news/2481651/avengers-endgame-fans-cool-clue-to-iron-man-snap-in-a-classic-scene",
+   "k": 100812,
+   "added": "2026-12-26"
   }
  ],
- "updated": "2026-11-25"
+ "updated": "2026-12-26"
 }
